@@ -1,0 +1,300 @@
+[{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d07"
+  },
+  "name": "وزارة التجارة",
+  "picture": "Ministry-of-Commerce.png",
+  "btn": "btn%202.png",
+  "id": 1,
+  "object": {
+    "$oid": "61f90e91b8ad384fce16877d"
+  },
+  "type": "ministry",
+  "hue": "260"
+},{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d09"
+  },
+  "name": "وزارة الاستثمار",
+  "picture": "Investment.png",
+  "btn": "btn%205.png",
+  "id": 7,
+  "object": {
+    "$oid": "61fe5babd1a79b8e323a7b8d"
+  },
+  "type": "ministry",
+  "hue": "220"
+},{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d0a"
+  },
+  "name": "وزارة الإعلام",
+  "picture": "Ministry-of-Media.png",
+  "btn": "btn%206.png",
+  "id": 9,
+  "object": {
+    "$oid": "620cbee9b61b196207370366"
+  },
+  "type": "ministry",
+  "hue": "220"
+},{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d0b"
+  },
+  "name": "وزارة الاتصالات وتقنية المعلومات",
+  "picture": "Ministry-of-IT.png",
+  "btn": "btn%206.png",
+  "id": 10,
+  "object": {
+    "$oid": "621f84c802f1e9aa41d47296"
+  },
+  "type": "ministry",
+  "hue": "290"
+},{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d0c"
+  },
+  "name": "وزارة البيئة والمياه والزراعة",
+  "picture": "Ministry-of-water.png",
+  "btn": "btn%206.png",
+  "id": 11,
+  "object": {
+    "$oid": "620cbdff720d05c29102dbf6"
+  },
+  "type": "ministry",
+  "hue": "290"
+},{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d0d"
+  },
+  "name": "وزارة الاقتصاد والتخطيط",
+  "picture": "Ministry-of-Economy.png",
+  "btn": "btn%206.png",
+  "id": 12,
+  "object": {
+    "$oid": "620cbe5106e02a0905f2a14b"
+  },
+  "type": "ministry",
+  "hue": "220"
+},{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d0e"
+  },
+  "name": "وزارة التعليم",
+  "picture": "Ministry-of-education.png",
+  "btn": "btn%206.png",
+  "id": 13,
+  "object": {
+    "$oid": "621f855dda726c1eceae8a14"
+  },
+  "type": "ministry",
+  "hue": "220"
+},{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d0f"
+  },
+  "name": "وزارة الثقافة",
+  "picture": "Ministry-of-culture.png",
+  "btn": "btn%206.png",
+  "id": 14,
+  "object": {
+    "$oid": "620cbe9572d5f61057adf748"
+  },
+  "type": "ministry",
+  "hue": "220"
+},{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d10"
+  },
+  "name": "وزارة الحج والعمرة",
+  "picture": "Ministry-of-hajj.png",
+  "btn": "btn%206.png",
+  "id": 15,
+  "object": {
+    "$oid": "620cbd4cca6d8ae5a4d4d123"
+  },
+  "type": "ministry",
+  "hue": "220"
+},{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d11"
+  },
+  "name": "وزارة الحرس الوطني",
+  "picture": "Ministry-of-National-Guard.png",
+  "btn": "btn%206.png",
+  "id": 16,
+  "object": {
+    "$oid": "620cbbe0e7b96d8d9b6a8611"
+  },
+  "type": "ministry",
+  "hue": "220"
+},{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d12"
+  },
+  "name": "وزارة الخارجية",
+  "picture": "Ministry-of-Forign-Affairs.png",
+  "btn": "btn%206.png",
+  "id": 17,
+  "object": {
+    "$oid": "620cbd972ba2f2b7c84ad4f0"
+  },
+  "type": "ministry",
+  "hue": "325"
+},{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d13"
+  },
+  "name": "وزارة الداخلية",
+  "picture": "Ministry-of-Interior.png",
+  "btn": "btn%206.png",
+  "id": 18,
+  "object": {
+    "$oid": "620cbc8e0c70c41f76d70f52"
+  },
+  "type": "ministry",
+  "hue": "220"
+},{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d14"
+  },
+  "name": "وزارة الدفاع",
+  "picture": "Ministry-of-Defense.png",
+  "btn": "btn%206.png",
+  "id": 19,
+  "object": {
+    "$oid": "620cbe7421ed59b3dca46d8e"
+  },
+  "type": "ministry",
+  "hue": "220"
+},{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d15"
+  },
+  "name": "وزارة الرياضة",
+  "picture": "Ministry-of-Sport.png",
+  "btn": "btn%206.png",
+  "id": 19,
+  "object": {
+    "$oid": "621f859bef92108ecc064b3e"
+  },
+  "type": "ministry",
+  "hue": "220"
+},{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d16"
+  },
+  "name": "وزارة السياحة",
+  "picture": "Ministry-of-Tourism.png",
+  "btn": "btn%206.png",
+  "id": 20,
+  "object": {
+    "$oid": "620cbbb7a9e2510b6b1cc2e0"
+  },
+  "type": "ministry",
+  "hue": "220"
+},{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d17"
+  },
+  "name": "وزارة الشؤون الإسلامية والدعوة والإرشاد",
+  "picture": "Ministry-of-Islam.png",
+  "btn": "btn%206.png",
+  "id": 21,
+  "object": {
+    "$oid": "620cbc28fbd2f5c030d18a49"
+  },
+  "type": "ministry",
+  "hue": "220"
+},{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d18"
+  },
+  "name": "وزارة الصحة",
+  "picture": "Ministry-of-Health.png",
+  "btn": "btn%206.png",
+  "id": 22,
+  "object": {
+    "$oid": "620cbd25f9050dc07f72d4a7"
+  },
+  "type": "ministry",
+  "hue": "220"
+},{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d19"
+  },
+  "name": "وزارة الصناعة والثروة المعدنية",
+  "picture": "Ministry-of-Industry.png",
+  "btn": "btn%206.png",
+  "id": 23,
+  "object": {
+    "$oid": "620cbb3184050173f49ceb78"
+  },
+  "type": "ministry",
+  "hue": "220"
+},{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d1a"
+  },
+  "name": "وزارة العدل",
+  "picture": "Ministry-of-Justice.png",
+  "btn": "btn%206.png",
+  "id": 24,
+  "object": {
+    "$oid": "620cbec1f6c3c324d0e3eb84"
+  },
+  "type": "ministry",
+  "hue": "220"
+},{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d1b"
+  },
+  "name": "وزارة المالية",
+  "picture": "Ministry-of-Finance.png",
+  "btn": "btn%206.png",
+  "id": 25,
+  "object": {
+    "$oid": "620cbdc341347208d24c9097"
+  },
+  "type": "ministry",
+  "hue": "220"
+},{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d1c"
+  },
+  "name": "وزارة النقل والخدمات اللوجستية ",
+  "picture": "Ministry-of-Transport.png",
+  "btn": "btn%206.png",
+  "id": 26,
+  "object": {
+    "$oid": "620cbb79321b20011d7412c4"
+  },
+  "type": "ministry",
+  "hue": "220"
+},{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d1d"
+  },
+  "name": "وزارة الطاقة",
+  "picture": "Ministry-of-Energy.png",
+  "btn": "btn%206.png",
+  "id": 27,
+  "object": {
+    "$oid": "620cbe21b5ec883776a23cbb"
+  },
+  "type": "ministry",
+  "hue": "220"
+},{
+  "_id": {
+    "$oid": "621f881c4728b949675c8d1e"
+  },
+  "name": "وزارة الشؤون البلدية والقروية والإسكان ",
+  "picture": "Ministry-of-Energy.png",
+  "btn": "btn%206.png",
+  "id": 28,
+  "object": {
+    "$oid": "61fbb9fac7c61c0458c19e3d"
+  },
+  "type": "ministry",
+  "hue": "220"
+}]

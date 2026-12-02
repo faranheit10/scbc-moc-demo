@@ -1,0 +1,66 @@
+[{
+  "_id": {
+    "$oid": "621f880b4728b949675c8d02"
+  },
+  "name": "اتحاد الغرف السعودية",
+  "picture": "Council-of-Saudi-Chambers.png",
+  "btn": "btn%201.png",
+  "id": 0,
+  "object": {
+    "$oid": "620ce06f4e36108a66f92c13"
+  },
+  "type": "entity",
+  "hue": "90"
+},{
+  "_id": {
+    "$oid": "621f880b4728b949675c8d03"
+  },
+  "name": "هيئة الزكاة والضرائب والجمارك",
+  "picture": "Zakat.png",
+  "btn": "btn%207.png",
+  "id": 3,
+  "hue": "300",
+  "object": {
+    "$oid": "621f862048014492cc8e8a4b"
+  },
+  "type": "entity"
+},{
+  "_id": {
+    "$oid": "621f880b4728b949675c8d04"
+  },
+  "name": "مُدد",
+  "picture": "Mudad.png",
+  "btn": "btn%204.png",
+  "id": 4,
+  "object": {
+    "$oid": "620ce09dfc9598ac1be2c8d2"
+  },
+  "type": "entity",
+  "hue": "312"
+},{
+  "_id": {
+    "$oid": "621f880b4728b949675c8d05"
+  },
+  "name": "المؤسسة العامة للتأمينات الإجتماعية",
+  "picture": "Social-Insurance.png",
+  "btn": "btn%209.png",
+  "id": 6,
+  "object": {
+    "$oid": "61fb96821a404500ee113d60"
+  },
+  "type": "entity",
+  "hue": "248"
+},{
+  "_id": {
+    "$oid": "621f880b4728b949675c8d06"
+  },
+  "name": "قوى",
+  "picture": "Qiwa.png",
+  "btn": "btn%206.png",
+  "id": 8,
+  "object": {
+    "$oid": "620ce0db46925eeae309df66"
+  },
+  "type": "entity",
+  "hue": "290"
+}]

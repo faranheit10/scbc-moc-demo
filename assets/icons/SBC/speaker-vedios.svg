@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 25.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 274.1 270.7" style="enable-background:new 0 0 274.1 270.7;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill-rule:evenodd;clip-rule:evenodd;fill:#9D6BBD;}
+	.st1{fill-rule:evenodd;clip-rule:evenodd;fill:#01A2FD;}
+	.st2{fill-rule:evenodd;clip-rule:evenodd;fill:#4E4BEC;}
+</style>
+<g id="Artboard-16">
+	<path id="Fill-277" class="st0" d="M146.8,108.8c21,1.4,37.5,19,37.5,40.1c0,21.1-16.5,38.7-37.5,40.1V108.8z"/>
+	<polygon id="Fill-286" class="st1" points="47.3,184.3 56.7,184.3 56.7,146.5 47.3,146.5 	"/>
+	<path id="Fill-279" class="st2" d="M255.2,141.8h-57.5v-9.5h57.5c5.2,0,9.5-4.2,9.5-9.5v-104c0-5.2-4.2-9.5-9.5-9.5H113.4
+		c-5.2,0-9.5,4.2-9.5,9.5v75.6h-9.5V18.9C94.5,8.5,103,0,113.4,0h141.8c10.4,0,18.9,8.5,18.9,18.9v104
+		C274.1,133.3,265.6,141.8,255.2,141.8"/>
+	<polygon id="Fill-281" class="st1" points="113.4,47.3 122.9,47.3 122.9,37.8 113.4,37.8 	"/>
+	<polygon id="Fill-283" class="st1" points="113.4,66.2 122.9,66.2 122.9,56.7 113.4,56.7 	"/>
+	<polygon id="Fill-284" class="st1" points="113.4,28.4 122.9,28.4 122.9,18.9 113.4,18.9 	"/>
+	<path id="Fill-285" class="st2" d="M40.2,118.1c-16.9,0-30.7,13.8-30.7,30.7s13.8,30.7,30.7,30.7h35.4c25.4,0,49.3,7.6,66.2,20.6
+		V97.5c-16.9,13-40.8,20.6-66.2,20.6H40.2z M151.2,222.5l-8.1-8.5c-15-15.6-40.2-25-67.5-25H40.2C18,189,0,171,0,148.9
+		s18-40.2,40.2-40.2h35.4c27.3,0,52.5-9.3,67.5-25l8.1-8.5V222.5z"/>
+	<path id="Fill-287" class="st2" d="M89.8,264.6c-6.5,0-12.5-3.3-16-8.9l-43.4-69.4l8-5l43.4,69.4c1.8,2.8,4.7,4.5,8,4.5
+		c5.2,0,9.5-4.2,9.5-9.5c0-1.7-0.5-3.4-1.5-5l-33.7-54l8-5l33.7,54c1.9,3,2.9,6.5,2.9,10C108.7,256.2,100.2,264.6,89.8,264.6"/>
+	<path id="Fill-288" class="st0" d="M181.4,232.4l-3.5-8.8c18.2-7.2,30-24.4,30-44h9.5C217.4,203.1,203.3,223.8,181.4,232.4"/>
+	<path id="Fill-289" class="st0" d="M185.7,270.7l-2.5-9.1c36.8-10.1,62.5-43.8,62.5-82c0-3.1-0.1-5.9-0.4-8.8l9.4-1
+		c0.3,3.2,0.5,6.3,0.5,9.7C255.2,222,226.6,259.5,185.7,270.7"/>
+	<polygon id="Fill-290" class="st1" points="176.8,42.5 210.7,71 176.8,99.3 	"/>
+</g>
+<script  type="text/javascript">//<![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// 
+	]]>
+</script>
+</svg>

@@ -1,0 +1,80 @@
+// Theme Specific Variables
+//
+// Tayseer's primary action is $T-purple under white text, which is what the app
+// palette in `styles.scss` already uses for --color-dark-blue. PrimeNG kept its
+// own magenta, so a PrimeNG button and an app button sat side by side in two
+// different purples. Dark and darker are $T-purple stepped down for hover and
+// active; Tayseer has no token for those states.
+$primaryColor: #8E8DD4;
+$primaryDarkColor: #7D7CBB;
+$primaryDarkerColor: #6C6BA1;
+$primaryTextColor: #ffffff;
+
+$colors: (
+    "blue": #2196F3,
+    "green": #4caf50,
+    "yellow": #FBC02D,
+    "cyan": #00BCD4,
+    "pink": #E91E63,
+    "indigo": #3F51B5,
+    "teal": #009688,
+    "orange": #F57C00,
+    "bluegray": #607D8B,
+    "purple": #9C27B0,
+    "red": #FF4032,
+    "primary": $primaryColor
+);
+
+// Mandatory Designer Variables
+@import './variables/general';
+@import './variables/form';
+@import './variables/button';
+@import './variables/panel';
+@import './variables/_data';
+@import './variables/_overlay';
+@import './variables/_message';
+@import './variables/_menu';
+@import './variables/_media';
+@import './variables/_misc';
+
+:root {
+    // The surface ramp, from the Tayseer palette: a → raised card, b → page,
+    // c/d → the two step-ups PrimeNG uses for hovers and borders.
+    --surface-a:var(--color-content-bg-white);
+    --surface-b:var(--color-content-bg);
+    --surface-c:var(--color-nav-white);
+    --surface-d:var(--color-sticky-border);
+    --surface-e:var(--color-content-bg-white);
+    --surface-f:var(--color-content-bg-white);
+    --text-color:var(--color-text-ink);
+    --text-color-secondary:var(--color-text-grey);
+    --primary-color:var(--color-dark-blue);
+    --primary-color-text:var(--color-text-white);
+    --font-family:"SSTArabic", "DINNextLTArabic", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    --surface-0: #ffffff;
+    --surface-50: #FAFAFA;
+    --surface-100: #F5F5F5;
+    --surface-200: #EEEEEE;
+    --surface-300: #E0E0E0;
+    --surface-400: #BDBDBD;
+    --surface-500: #9E9E9E;
+    --surface-600: #757575;
+    --surface-700: #616161;
+    --surface-800: #424242;
+    --surface-900: #212121;
+    --content-padding:#{$panelContentPadding};
+    --inline-spacing:#{$inlineSpacing};
+    --border-radius:#{$borderRadius};
+    --surface-ground:var(--color-content-bg);
+    --surface-section:var(--color-content-bg-white);
+    --surface-card:var(--color-content-bg-white);
+    --surface-overlay:var(--color-content-bg-white);
+    --surface-border:var(--color-sticky-border);
+    --surface-hover:var(--color-nav-white);
+    --maskbg: #{$maskBg};
+    --highlight-bg: #{$highlightBg};
+    --highlight-text-color: #{$highlightTextColor};
+    --focus-ring: #{$focusShadow};
+    // Native controls, scrollbars and autofill follow this, not our CSS.
+    color-scheme: dark;
+}

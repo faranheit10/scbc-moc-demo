@@ -1,0 +1,115 @@
+/// Padding of an inplace element
+/// @group misc
+$inplacePadding: $inputPadding;
+
+/// Background of an inplace element in hover state
+/// @group misc
+$inplaceHoverBg: var(--color-nav-white);
+
+/// Text color of an inplace element in hover state
+/// @group misc
+$inplaceTextHoverColor: $textColor;
+
+/// Background of a badge
+/// @group misc
+$badgeBg: var(--color-dark-blue);
+
+/// Text color of a badge
+/// @group misc
+$badgeTextColor: var(--color-text-white);
+
+/// Minimum width of a badge
+/// @group misc
+$badgeMinWidth: 1.5rem;
+
+/// Height of a badge
+/// @group misc
+$badgeHeight: 1.5rem;
+
+/// Font weight of a badge
+/// @group misc
+$badgeFontWeight: 700;
+
+/// Font size of a badge
+/// @group misc
+$badgeFontSize: .75rem;
+
+/// Padding of a badge
+/// @group misc
+$tagPadding: .25rem .4rem;
+
+/// Height of a progress bar
+/// @group misc
+$progressBarHeight: 1.5rem;
+
+/// Border of a progress bar
+/// @group misc
+$progressBarBorder: 0 none;
+
+/// Background of a progress bar
+/// @group misc
+$progressBarBg: var(--color-sticky-border);
+
+/// Background of a progress bar value
+/// @group misc
+$progressBarValueBg: var(--color-dark-blue);
+
+/// Text color of a progress bar value
+/// @group misc
+$progressBarValueTextColor:var(--color-text-white);
+
+/// Background of an avatar
+/// @group misc
+$avatarBg: var(--color-nav-white);
+
+/// Text color of an avatar
+/// @group misc
+$avatarTextColor:$textColor;
+
+/// Background of a chip
+/// @group misc
+$chipBg: var(--color-nav-white);
+
+/// Text color of a chip
+/// @group misc
+$chipTextColor:$textColor;
+
+/// Border radius of a chip
+/// @group misc
+$chipBorderRadius:16px;
+
+/// Background of a scrollTop
+/// @group misc
+$scrollTopBg:rgba(0,0,0,0.7);
+
+/// Background of a scrollTop in hover state
+/// @group misc
+$scrollTopHoverBg:rgba(0,0,0,0.8);
+
+/// Width of a scrollTop
+/// @group misc
+$scrollTopWidth:3rem;
+
+/// Height of a scrollTop
+/// @group misc
+$scrollTopHeight:3rem;
+
+/// Border radius of a scrollTop
+/// @group misc
+$scrollTopBorderRadius:50%;
+
+/// Font size of a scrollTop
+/// @group misc
+$scrollTopFontSize:1.5rem;
+
+/// Text color of a scrollTop
+/// @group misc
+$scrollTopTextColor:#f8f9fa;
+
+/// Background of a skeleton
+/// @group misc
+$skeletonBg: var(--color-nav-white);
+
+/// Background of a skeleton animation
+/// @group misc
+$skeletonAnimationBg: rgba(255, 255, 255, 0.08);

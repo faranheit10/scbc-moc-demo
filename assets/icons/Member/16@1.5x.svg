@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="background: #292B2D;">
+    <title>Icons / Member / 16@1.5x</title>
+    <g id="Icons-/-Member-/-16" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <rect fill="#292B2D" x="0" y="0" width="16" height="16"></rect>
+        <g id="Group-11">
+            <g id="Group-8-Copy-2">
+                <rect id="Rectangle" x="0" y="0" width="16" height="16"></rect>
+            </g>
+            <g id="Group-10" transform="translate(3.000000, 3.000000)" stroke="#FFFFFF" stroke-width="2">
+                <circle id="Oval" cx="5" cy="3" r="3"></circle>
+                <path d="M1.40330444,7.13593549 C0.457329346,8.21497029 -0.00870489759,9.6098225 0.00012308414,11 M9.99998473,10.9760949 C10.0032201,9.52973374 9.4924151,8.08407229 8.47328853,7" id="Shape" stroke-linejoin="round"></path>
+            </g>
+        </g>
+    </g>
+</svg>

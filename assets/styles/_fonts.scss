@@ -1,0 +1,100 @@
+
+@font-face {
+    font-family: 'SSTArabic'; /*a name to be used later*/
+    font-style: normal;
+    font-weight: 200;
+    src:  local('SST Arabic Light'), local('sst-arabic-light'), local('SST Arabic'), local('sst-arabic'), 
+    url('./fonts/SST-Arabic-Light.ttf'); /*URL to font*/
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SSTArabic'; /*a name to be used later*/
+    font-style: normal;
+    font-weight: 400;
+    src:  local('SST Arabic Roman'), local('sst-arabic-roman'), local('SST Arabic'), local('sst-arabic'), 
+    url('./fonts/SST-Arabic-Roman.ttf'); /*URL to font*/
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SSTArabic'; /*a name to be used later*/
+    font-style: normal;
+    font-weight: 400;
+    src:  local('SST Arabic Medium'), local('sst-arabic-medium') 
+    url('./fonts/SST-Arabic-Medium.ttf'); /*URL to font*/
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SSTArabic'; /*a name to be used later*/
+    font-style: normal;
+    font-weight: 700;
+    src:  local('SST Arabic Bold'), local('sst-arabic-bold'),
+    url('./fonts/SST-Arabic-Bold.ttf'); /*URL to font*/
+    font-display: swap;
+}
+
+
+@font-face {
+    font-family: 'DINNextLTArabic'; /* Name to be used later */
+    font-style: normal;
+    font-weight: 900; /* Black */
+    src: local('DINNextLTArabic Black'), local('din-nextlt-arabic-black'),
+         url('./fonts/DINNextLTArabic-Black.ttf') format('truetype'); /* URL to font */
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DINNextLTArabic'; /* Name to be used later */
+    font-style: normal;
+    font-weight: 700; /* Bold */
+    src: local('DINNextLTArabic Bold'), local('din-nextlt-arabic-bold'),
+         url('./fonts/DINNextLTArabic-Bold.ttf') format('truetype'); /* URL to font */
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DINNextLTArabic'; /* Name to be used later */
+    font-style: normal;
+    font-weight: 800; /* Heavy */
+    src: local('DINNextLTArabic Heavy'), local('din-nextlt-arabic-heavy'),
+         url('./fonts/DINNextLTArabic-Heavy.ttf') format('truetype'); /* URL to font */
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DINNextLTArabic'; /* Name to be used later */
+    font-style: normal;
+    font-weight: 200; /* Light */
+    src: local('DINNextLTArabic Light'), local('din-nextlt-arabic-light'),
+         url('./fonts/DINNextLTArabic-Light.ttf') format('truetype'); /* URL to font */
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DINNextLTArabic'; /* Name to be used later */
+    font-style: normal;
+    font-weight: 500; /* Medium */
+    src: local('DINNextLTArabic Medium'), local('din-nextlt-arabic-medium'),
+         url('./fonts/DINNextLTArabic-Medium.ttf') format('truetype'); /* URL to font */
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DINNextLTArabic'; /* Name to be used later */
+    font-style: normal;
+    font-weight: 400; /* Regular */
+    src: local('DINNextLTArabic Regular'), local('din-nextlt-arabic-regular'),
+         url('./fonts/DINNextLTArabic-Regular.ttf') format('truetype'); /* URL to font */
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DINNextLTArabic'; /* Name to be used later */
+    font-style: normal;
+    font-weight: 100; /* UltraLight */
+    src: local('DINNextLTArabic UltraLight'), local('din-nextlt-arabic-ultralight'),
+         url('./fonts/DINNextLTArabic-UltraLight.ttf') format('truetype'); /* URL to font */
+    font-display: swap;
+}

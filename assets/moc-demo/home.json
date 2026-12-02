@@ -1,0 +1,199 @@
+{
+  "generatedAt": "2026-12-02T08:00:00+03:00",
+  "metrics": [
+    {
+      "id": "complaints-today",
+      "labelAr": "شكاوى واردة اليوم",
+      "labelEn": "Complaints received today",
+      "value": "2,340",
+      "deltaAr": "+12% عن الأسبوع الماضي",
+      "deltaEn": "+12% vs last week",
+      "tone": "warning",
+      "noteAr": "ذروة موسمية متوقعة",
+      "noteEn": "Expected seasonal peak"
+    },
+    {
+      "id": "sla-risk",
+      "labelAr": "حالات قاربت مهلة الإنجاز",
+      "labelEn": "Cases near SLA",
+      "value": "184",
+      "deltaAr": "من 214,000 ربع سنوياً",
+      "deltaEn": "of 214,000 per quarter",
+      "tone": "danger",
+      "noteAr": "تحتاج قراراً خلال 24 ساعة",
+      "noteEn": "Decision needed within 24 hours"
+    },
+    {
+      "id": "pending-approvals",
+      "labelAr": "ملفات جاهزة للاعتماد",
+      "labelEn": "Files ready to approve",
+      "value": "312",
+      "deltaAr": "68% من قائمة الانتظار",
+      "deltaEn": "68% of the queue",
+      "tone": "success",
+      "noteAr": "فحص آلي مكتمل",
+      "noteEn": "Automated pre-check complete"
+    },
+    {
+      "id": "inspections-today",
+      "labelAr": "زيارات تفتيش اليوم",
+      "labelEn": "Inspections today",
+      "value": "1,420",
+      "deltaAr": "من 500,000 سنوياً",
+      "deltaEn": "of 500,000 per year",
+      "tone": "info",
+      "noteAr": "62% مخططة",
+      "noteEn": "62% planned"
+    }
+  ],
+  "lanes": [
+    {
+      "id": "consumer",
+      "titleAr": "حماية المستهلك",
+      "titleEn": "Consumer Protection",
+      "descriptionAr": "فرز الشكاوى، كشف المتاجر المتكررة، ومراقبة المتاجر الإلكترونية.",
+      "descriptionEn": "Triage complaints, spot repeat merchants, and monitor online stores.",
+      "route": "/moc/consumer/complaints",
+      "count": "214",
+      "countLabelAr": "شكوى مفتوحة",
+      "countLabelEn": "open complaints",
+      "tone": "warning",
+      "ideas": [1, 8, 11]
+    },
+    {
+      "id": "business",
+      "titleAr": "تمكين الأعمال",
+      "titleEn": "Business Enablement",
+      "descriptionAr": "خطة تأسيس مخصصة، فحص طلبات المتاجر، وتذكير بالمواعيد النظامية.",
+      "descriptionEn": "A tailored setup plan, application pre-check, and deadline reminders.",
+      "route": "/moc/business/setup",
+      "count": "312",
+      "countLabelAr": "ملف جاهز",
+      "countLabelEn": "files ready",
+      "tone": "success",
+      "ideas": [2, 4, 7]
+    },
+    {
+      "id": "policy",
+      "titleAr": "السياسات والإصلاح",
+      "titleEn": "Policy & Reform",
+      "descriptionAr": "قراءة الاشتراكات العامة وربط نقاط الألم بالمؤشرات العالمية.",
+      "descriptionEn": "Read public consultations and connect pain points to global indices.",
+      "route": "/moc/policy/istitlaa",
+      "count": "2,500",
+      "countLabelAr": "تعليق قيد التحليل",
+      "countLabelEn": "comments in review",
+      "tone": "info",
+      "ideas": [5, 9]
+    },
+    {
+      "id": "field",
+      "titleAr": "الفروع والميدان",
+      "titleEn": "Branch & Field",
+      "descriptionAr": "زيارات ميدانية دون اتصال، مسودات مخالفات مدعومة بمصادر، ومتابعة الفروع.",
+      "descriptionEn": "Offline field visits, cited violation drafts, and branch follow-up.",
+      "route": "/moc/field/inspections",
+      "count": "184",
+      "countLabelAr": "زيارة اليوم",
+      "countLabelEn": "visits today",
+      "tone": "neutral",
+      "ideas": [6]
+    },
+    {
+      "id": "knowledge",
+      "titleAr": "المعرفة والكفاءات",
+      "titleEn": "Knowledge & People",
+      "descriptionAr": "إجابات موثّقة لموظفي المراكز، وتدريب بالمحاكاة قبل التطبيق.",
+      "descriptionEn": "Cited answers for agents, and simulation training before rollout.",
+      "route": "/moc/knowledge/assistant",
+      "count": "1,240",
+      "countLabelAr": "موظف مستفيد",
+      "countLabelEn": "staff covered",
+      "tone": "success",
+      "ideas": [3, 10]
+    },
+    {
+      "id": "oversight",
+      "titleAr": "الثقة والرقابة",
+      "titleEn": "Trust & Oversight",
+      "descriptionAr": "خريطة ملكية مترابطة للمخاطر العالية، بقيادة محقق بشري.",
+      "descriptionEn": "A connected ownership map for high-risk cases, with a human investigator.",
+      "route": "/moc/oversight/ownership",
+      "count": "34,000",
+      "countLabelAr": "فحص إخفاء",
+      "countLabelEn": "concealment checks",
+      "tone": "danger",
+      "ideas": [11]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T-1042",
+      "titleAr": "شكوى متجر إلكتروني — 14 شكوى سابقة",
+      "titleEn": "Online store complaint — 14 prior cases",
+      "lane": "consumer",
+      "dueAr": "خلال 3 ساعات",
+      "dueEn": "Due in 3 hours",
+      "priority": "high",
+      "route": "/moc/consumer/complaints"
+    },
+    {
+      "id": "T-2188",
+      "titleAr": "140 طلب توثيق متجر جاهز للاعتماد",
+      "titleEn": "140 store verifications ready to approve",
+      "lane": "business",
+      "dueAr": "خلال 6 ساعات",
+      "dueEn": "Due in 6 hours",
+      "priority": "high",
+      "route": "/moc/business/precheck"
+    },
+    {
+      "id": "T-3301",
+      "titleAr": "مسودة رد على تعليقات المادة 12",
+      "titleEn": "Draft reply on Article 12 comments",
+      "lane": "policy",
+      "dueAr": "غداً",
+      "dueEn": "Tomorrow",
+      "priority": "medium",
+      "route": "/moc/policy/istitlaa"
+    },
+    {
+      "id": "T-4120",
+      "titleAr": "تقرير مخالفة بانتظار التوقيع",
+      "titleEn": "Violation report awaiting signature",
+      "lane": "field",
+      "dueAr": "اليوم",
+      "dueEn": "Today",
+      "priority": "medium",
+      "route": "/moc/field/inspections"
+    },
+    {
+      "id": "T-5077",
+      "titleAr": "تحديث دليل الإجراءات — نسخة جديدة",
+      "titleEn": "Procedure guide update — new version",
+      "lane": "knowledge",
+      "dueAr": "خلال يومين",
+      "dueEn": "In 2 days",
+      "priority": "low",
+      "route": "/moc/knowledge/assistant"
+    },
+    {
+      "id": "T-6021",
+      "titleAr": "مراجعة خريطة ملكية — 3 شركات",
+      "titleEn": "Ownership map review — 3 companies",
+      "lane": "oversight",
+      "dueAr": "خلال 5 أيام",
+      "dueEn": "In 5 days",
+      "priority": "low",
+      "route": "/moc/oversight/ownership"
+    }
+  ],
+  "impact": {
+    "lowSar": 34000000,
+    "highSar": 52000000,
+    "hoursLow": 380000,
+    "hoursHigh": 560000,
+    "noteAr": "نطاق تقديري بعد إزالة التداخل بين مسار الاتصالات والشكاوى. الافتراضات قابلة للتعديل في شاشة الأثر.",
+    "noteEn": "Indicative range after removing overlap between the contact-centre and complaint lanes. Assumptions are editable on the Impact screen."
+  }
+}
