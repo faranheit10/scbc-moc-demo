@@ -1,1 +1,856 @@
-{"generatedAt":"2026-12-02T08:00:00+03:00","scenarios":[{"id":"warranty","titleAr":"مدير متجر يرفض الضمان","titleEn":"Store manager refuses a warranty claim","personaAr":"مدير إلكترونيات دفاعي","personaEn":"Defensive electronics manager","difficultyAr":"صعب","difficultyEn":"Hard","objectiveAr":"تطبيق المادة 9 وتهدئة المتصل.","objectiveEn":"Apply Article 9 and calm the caller."},{"id":"refund","titleAr":"مستهلك غاضب يطلب استرداداً","titleEn":"Angry consumer demands a refund","personaAr":"مستهلكة غاضبة","personaEn":"Angry consumer","difficultyAr":"متوسط","difficultyEn":"Medium","objectiveAr":"التحقق من الإيصال وشرح المسار.","objectiveEn":"Verify the receipt and explain the path."},{"id":"investor","titleAr":"مستثمر أجنبي مرتبك","titleEn":"Confused foreign investor","personaAr":"مستثمر يبحث عن ترخيص","personaEn":"Investor seeking a licence","difficultyAr":"سهل","difficultyEn":"Easy","objectiveAr":"تبسيط الخطوات وتحديد الرسوم.","objectiveEn":"Simplify steps and confirm fees."}],"script":{"scenarioId":"warranty","turns":[{"personaAr":"الجهاز تعطل بعد شهرين، والضمان انتهى. لن أصلحه على حسابي.","personaEn":"The device broke after two months and the warranty is over. I will not pay for the repair.","options":[{"textAr":"أتفهم موقفك. دعنا نتحقق من تاريخ الشراء وفاتورة الضمان أولاً.","textEn":"I understand. Let us first verify the purchase date and warranty invoice.","score":25,"feedbackAr":"بداية صحيحة: تحقق قبل الحكم.","feedbackEn":"Correct start: verify before judging."},{"textAr":"الضمان انتهى، لا يمكننا مساعدتك.","textEn":"The warranty is over; we cannot help.","score":5,"feedbackAr":"رفض مبكر دون تحقق.","feedbackEn":"Premature refusal without verification."},{"textAr":"هذه مسؤولية الشركة المصنعة وليست مسؤوليتنا.","textEn":"This is the manufacturer’s responsibility, not ours.","score":8,"feedbackAr":"تحويل المسؤولية دون فحص.","feedbackEn":"Deflecting responsibility without checking."}]},{"personaAr":"الفاتورة موجودة، لكنهم يقولون إن العيب من الاستخدام.","personaEn":"I have the invoice, but they say the defect is from misuse.","options":[{"textAr":"سأطلب تقريراً فنياً مستقلاً، وفي حال ثبت أنه عيب مصنعي يغطيه الضمان.","textEn":"I will request an independent technical report; if it is a manufacturing defect, the warranty covers it.","score":25,"feedbackAr":"استخدمت مساراً محايداً.","feedbackEn":"Used a neutral path."},{"textAr":"كلام المتجر مقبول، لا يمكننا التدخل.","textEn":"The store’s word is accepted; we cannot intervene.","score":5,"feedbackAr":"قبلت ادعاء الطرف دون دليل.","feedbackEn":"Accepted one side without evidence."},{"textAr":"سأصدر غرامة فورية للمتجر.","textEn":"I will issue an immediate fine.","score":10,"feedbackAr":"تصعيد قبل إثبات المخالفة.","feedbackEn":"Escalated before proving the violation."}]},{"personaAr":"وكم يستغرق هذا التقرير؟ أنا محتاج الجهاز.","personaEn":"How long does the report take? I need the device.","options":[{"textAr":"خمسة أيام عمل، وسأتابع الطلب وأبلغك بأي تحديث.","textEn":"Five working days; I will track it and update you.","score":25,"feedbackAr":"مدة واقعية والتزام بالمتابعة.","feedbackEn":"Realistic timeline and follow-up."},{"textAr":"لا أعرف، راجع المتجر.","textEn":"I do not know; check with the store.","score":3,"feedbackAr":"عدم تقديم التزام.","feedbackEn":"No commitment offered."},{"textAr":"شهر تقريباً.","textEn":"About a month.","score":8,"feedbackAr":"مدة غير دقيقة وغير واقعية.","feedbackEn":"Inaccurate and unrealistic."}]},{"personaAr":"حسناً، سأنتظر. أرجو ألا أضطر للشكوى مرة أخرى.","personaEn":"Fine, I will wait. I hope I do not have to complain again.","options":[{"textAr":"سجّلت التزاماً بالمتابعة وسيصلك رقم الطلب. شكراً لتعاونك.","textEn":"I recorded the follow-up and you will receive the case number. Thank you.","score":25,"feedbackAr":"أغلقت المكالمة بوضوح.","feedbackEn":"Closed the call clearly."},{"textAr":"لا داعي للشكوى، الأمر بسيط.","textEn":"No need to complain; it is simple.","score":6,"feedbackAr":"قللت من قلق المتصل.","feedbackEn":"Minimised the caller’s concern."},{"textAr":"سأغلق الطلب الآن.","textEn":"I will close the case now.","score":4,"feedbackAr":"أغلقت دون التزام.","feedbackEn":"Closed without commitment."}]}]},"rubric":[{"key":"verify","labelAr":"التحقق من الهوية والوقائع","labelEn":"Identity and facts","weight":20},{"key":"law","labelAr":"الاستشهاد النظامي","labelEn":"Legal citation","weight":25},{"key":"empathy","labelAr":"التعاطف والتهدئة","labelEn":"Empathy and de-escalation","weight":20},{"key":"clarity","labelAr":"وضوح الخطوة التالية","labelEn":"Clear next step","weight":20},{"key":"close","labelAr":"إغلاق المكالمة","labelEn":"Call closure","weight":15}],"attempts":[{"nameAr":"سارة القحطاني","nameEn":"Sara Alqahtani","score":92,"scenario":"warranty"},{"nameAr":"ماجد العمري","nameEn":"Majed Alamri","score":78,"scenario":"refund"},{"nameAr":"ريم الدوسري","nameEn":"Reem Aldosari","score":64,"scenario":"investor"}],"managerMap":[{"branchAr":"الرياض","branchEn":"Riyadh","readiness":88,"weak":"law"},{"branchAr":"جدة","branchEn":"Jeddah","readiness":74,"weak":"empathy"},{"branchAr":"الدمام","branchEn":"Dammam","readiness":81,"weak":"law"},{"branchAr":"مكة","branchEn":"Makkah","readiness":69,"weak":"clarity"},{"branchAr":"أبها","branchEn":"Abha","readiness":77,"weak":"close"},{"branchAr":"المدينة","branchEn":"Madinah","readiness":84,"weak":"verify"}]}
+{
+  "generatedAt": "2026-12-02T08:00:00+03:00",
+  "scenarios": [
+    {
+      "id": "warranty",
+      "titleAr": "مستهلك يطالب بإصلاح تحت الضمان",
+      "titleEn": "Consumer pressing a warranty claim",
+      "personaAr": "مستهلك غاضب",
+      "personaEn": "Angry consumer",
+      "difficultyAr": "صعب",
+      "difficultyEn": "Hard",
+      "objectiveAr": "تطبيق الضمان وتهدئة المتصل.",
+      "objectiveEn": "Apply the warranty and calm the caller."
+    },
+    {
+      "id": "refund",
+      "titleAr": "مستهلك غاضب يطلب استرداداً",
+      "titleEn": "Angry consumer demands a refund",
+      "personaAr": "مستهلكة غاضبة",
+      "personaEn": "Angry consumer",
+      "difficultyAr": "متوسط",
+      "difficultyEn": "Medium",
+      "objectiveAr": "التحقق من الإيصال وشرح المسار.",
+      "objectiveEn": "Verify the receipt and explain the path."
+    },
+    {
+      "id": "investor",
+      "titleAr": "مستثمر أجنبي مرتبك",
+      "titleEn": "Confused foreign investor",
+      "personaAr": "مستثمر يبحث عن ترخيص",
+      "personaEn": "Investor seeking a licence",
+      "difficultyAr": "سهل",
+      "difficultyEn": "Easy",
+      "objectiveAr": "تبسيط الخطوات وتحديد الرسوم.",
+      "objectiveEn": "Simplify steps and confirm fees."
+    }
+  ],
+  "script": {
+    "scenarioId": "warranty",
+    "turns": [
+      {
+        "personaAr": "الجهاز تعطل بعد شهرين، والضمان انتهى. ما راح أصلحه على حسابي.",
+        "personaEn": "The device broke after two months and the warranty is over. I will not pay for the repair.",
+        "personaVoice": "saudi-male-merchant",
+        "audio": "assets/moc-demo/audio/roleplay-01.mp3",
+        "options": [
+          {
+            "textAr": "أتفهم موقفك. دعنا نتحقق من تاريخ الشراء وفاتورة الضمان أولاً.",
+            "textEn": "I understand. Let us first verify the purchase date and warranty invoice.",
+            "score": 21,
+            "feedbackAr": "بداية صحيحة: تحقق قبل الحكم.",
+            "feedbackEn": "Correct start: verify before judging.",
+            "criteria": {
+              "verify": 90,
+              "law": 70,
+              "empathy": 90,
+              "clarity": 90,
+              "close": 70
+            }
+          },
+          {
+            "textAr": "الضمان انتهى، لا يمكننا مساعدتك.",
+            "textEn": "The warranty is over; we cannot help.",
+            "score": 4,
+            "feedbackAr": "رفض مبكر دون تحقق.",
+            "feedbackEn": "Premature refusal without verification.",
+            "criteria": {
+              "verify": 20,
+              "law": 20,
+              "empathy": 10,
+              "clarity": 10,
+              "close": 10
+            }
+          },
+          {
+            "textAr": "هذه مسؤولية الشركة المصنعة وليست مسؤوليتنا.",
+            "textEn": "This is the manufacturer’s responsibility, not ours.",
+            "score": 5,
+            "feedbackAr": "تحويل المسؤولية دون فحص.",
+            "feedbackEn": "Deflecting responsibility without checking.",
+            "criteria": {
+              "verify": 30,
+              "law": 30,
+              "empathy": 10,
+              "clarity": 10,
+              "close": 10
+            }
+          }
+        ]
+      },
+      {
+        "personaAr": "الفاتورة موجودة، بس يقولون العيب من الاستخدام.",
+        "personaEn": "I have the invoice, but they say the defect is from misuse.",
+        "personaVoice": "saudi-male-merchant",
+        "audio": "assets/moc-demo/audio/roleplay-02.mp3",
+        "options": [
+          {
+            "textAr": "سأطلب تقريراً فنياً مستقلاً، وفي حال ثبت أنه عيب مصنعي يغطيه الضمان.",
+            "textEn": "I will request an independent technical report; if it is a manufacturing defect, the warranty covers it.",
+            "score": 21,
+            "feedbackAr": "استخدمت مساراً محايداً.",
+            "feedbackEn": "Used a neutral path.",
+            "criteria": {
+              "verify": 90,
+              "law": 90,
+              "empathy": 70,
+              "clarity": 90,
+              "close": 70
+            }
+          },
+          {
+            "textAr": "كلام المتجر مقبول، لا يمكننا التدخل.",
+            "textEn": "The store’s word is accepted; we cannot intervene.",
+            "score": 4,
+            "feedbackAr": "قبلت ادعاء الطرف دون دليل.",
+            "feedbackEn": "Accepted one side without evidence.",
+            "criteria": {
+              "verify": 20,
+              "law": 20,
+              "empathy": 10,
+              "clarity": 10,
+              "close": 10
+            }
+          },
+          {
+            "textAr": "سأصدر غرامة فورية للمتجر.",
+            "textEn": "I will issue an immediate fine.",
+            "score": 5,
+            "feedbackAr": "تصعيد قبل إثبات المخالفة.",
+            "feedbackEn": "Escalated before proving the violation.",
+            "criteria": {
+              "verify": 30,
+              "law": 30,
+              "empathy": 10,
+              "clarity": 10,
+              "close": 10
+            }
+          }
+        ]
+      },
+      {
+        "personaAr": "وكم يستغرق التقرير؟ أنا محتاج الجهاز.",
+        "personaEn": "How long does the report take? I need the device.",
+        "personaVoice": "saudi-male-merchant",
+        "audio": "assets/moc-demo/audio/roleplay-03.mp3",
+        "options": [
+          {
+            "textAr": "خمسة أيام عمل، وسأتابع الطلب وأبلغك بأي تحديث.",
+            "textEn": "Five working days; I will track it and update you.",
+            "score": 21,
+            "feedbackAr": "مدة واقعية والتزام بالمتابعة.",
+            "feedbackEn": "Realistic timeline and follow-up.",
+            "criteria": {
+              "verify": 90,
+              "law": 70,
+              "empathy": 90,
+              "clarity": 90,
+              "close": 90
+            }
+          },
+          {
+            "textAr": "لا أعرف، راجع المتجر.",
+            "textEn": "I do not know; check with the store.",
+            "score": 4,
+            "feedbackAr": "عدم تقديم التزام.",
+            "feedbackEn": "No commitment offered.",
+            "criteria": {
+              "verify": 20,
+              "law": 20,
+              "empathy": 10,
+              "clarity": 10,
+              "close": 10
+            }
+          },
+          {
+            "textAr": "شهر تقريباً.",
+            "textEn": "About a month.",
+            "score": 5,
+            "feedbackAr": "مدة غير دقيقة وغير واقعية.",
+            "feedbackEn": "Inaccurate and unrealistic.",
+            "criteria": {
+              "verify": 30,
+              "law": 30,
+              "empathy": 10,
+              "clarity": 10,
+              "close": 10
+            }
+          }
+        ]
+      },
+      {
+        "personaAr": "طيب، أنتظر. بس أرجو ما أضطر أشتكي مرة ثانية.",
+        "personaEn": "Fine, I will wait. I just hope I do not have to complain again.",
+        "personaVoice": "saudi-male-merchant",
+        "audio": "assets/moc-demo/audio/roleplay-04.mp3",
+        "options": [
+          {
+            "textAr": "سجّلت التزاماً بالمتابعة وسيصلك رقم الطلب. شكراً لتعاونك.",
+            "textEn": "I recorded the follow-up and you will receive the case number. Thank you.",
+            "score": 19,
+            "feedbackAr": "أغلقت المكالمة بوضوح.",
+            "feedbackEn": "Closed the call clearly.",
+            "criteria": {
+              "verify": 70,
+              "law": 70,
+              "empathy": 90,
+              "clarity": 70,
+              "close": 90
+            }
+          },
+          {
+            "textAr": "لا داعي للشكوى، الأمر بسيط.",
+            "textEn": "No need to complain; it is simple.",
+            "score": 3,
+            "feedbackAr": "قللت من قلق المتصل.",
+            "feedbackEn": "Minimised the caller’s concern.",
+            "criteria": {
+              "verify": 10,
+              "law": 10,
+              "empathy": 20,
+              "clarity": 10,
+              "close": 10
+            }
+          },
+          {
+            "textAr": "سأغلق الطلب الآن.",
+            "textEn": "I will close the case now.",
+            "score": 3,
+            "feedbackAr": "أغلقت دون التزام.",
+            "feedbackEn": "Closed without commitment.",
+            "criteria": {
+              "verify": 10,
+              "law": 10,
+              "empathy": 10,
+              "clarity": 10,
+              "close": 10
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "warranty": {
+      "scenarioId": "warranty",
+      "turns": [
+        {
+          "personaAr": "الجهاز تعطل بعد شهرين، والضمان انتهى. ما راح أصلحه على حسابي.",
+          "personaEn": "The device broke after two months and the warranty is over. I will not pay for the repair.",
+          "personaVoice": "saudi-male-merchant",
+          "audio": null,
+          "options": [
+            {
+              "textAr": "أتفهم موقفك. دعنا نتحقق من تاريخ الشراء وفاتورة الضمان أولاً.",
+              "textEn": "I understand. Let us first verify the purchase date and warranty invoice.",
+              "score": 21,
+              "feedbackAr": "بداية صحيحة: تحقق قبل الحكم.",
+              "feedbackEn": "Correct start: verify before judging.",
+              "criteria": {
+                "verify": 90,
+                "law": 70,
+                "empathy": 90,
+                "clarity": 90,
+                "close": 70
+              }
+            },
+            {
+              "textAr": "الضمان انتهى، لا يمكننا مساعدتك.",
+              "textEn": "The warranty is over; we cannot help.",
+              "score": 4,
+              "feedbackAr": "رفض مبكر دون تحقق.",
+              "feedbackEn": "Premature refusal without verification.",
+              "criteria": {
+                "verify": 20,
+                "law": 20,
+                "empathy": 10,
+                "clarity": 10,
+                "close": 10
+              }
+            },
+            {
+              "textAr": "هذه مسؤولية الشركة المصنعة وليست مسؤوليتنا.",
+              "textEn": "This is the manufacturer’s responsibility, not ours.",
+              "score": 5,
+              "feedbackAr": "تحويل المسؤولية دون فحص.",
+              "feedbackEn": "Deflecting responsibility without checking.",
+              "criteria": {
+                "verify": 30,
+                "law": 30,
+                "empathy": 10,
+                "clarity": 10,
+                "close": 10
+              }
+            }
+          ]
+        },
+        {
+          "personaAr": "الفاتورة موجودة، بس يقولون العيب من الاستخدام.",
+          "personaEn": "I have the invoice, but they say the defect is from misuse.",
+          "personaVoice": "saudi-male-merchant",
+          "audio": null,
+          "options": [
+            {
+              "textAr": "سأطلب تقريراً فنياً مستقلاً، وفي حال ثبت أنه عيب مصنعي يغطيه الضمان.",
+              "textEn": "I will request an independent technical report; if it is a manufacturing defect, the warranty covers it.",
+              "score": 21,
+              "feedbackAr": "استخدمت مساراً محايداً.",
+              "feedbackEn": "Used a neutral path.",
+              "criteria": {
+                "verify": 90,
+                "law": 90,
+                "empathy": 70,
+                "clarity": 90,
+                "close": 70
+              }
+            },
+            {
+              "textAr": "كلام المتجر مقبول، لا يمكننا التدخل.",
+              "textEn": "The store’s word is accepted; we cannot intervene.",
+              "score": 4,
+              "feedbackAr": "قبلت ادعاء الطرف دون دليل.",
+              "feedbackEn": "Accepted one side without evidence.",
+              "criteria": {
+                "verify": 20,
+                "law": 20,
+                "empathy": 10,
+                "clarity": 10,
+                "close": 10
+              }
+            },
+            {
+              "textAr": "سأصدر غرامة فورية للمتجر.",
+              "textEn": "I will issue an immediate fine.",
+              "score": 5,
+              "feedbackAr": "تصعيد قبل إثبات المخالفة.",
+              "feedbackEn": "Escalated before proving the violation.",
+              "criteria": {
+                "verify": 30,
+                "law": 30,
+                "empathy": 10,
+                "clarity": 10,
+                "close": 10
+              }
+            }
+          ]
+        },
+        {
+          "personaAr": "وكم يستغرق التقرير؟ أنا محتاج الجهاز.",
+          "personaEn": "How long does the report take? I need the device.",
+          "personaVoice": "saudi-male-merchant",
+          "audio": null,
+          "options": [
+            {
+              "textAr": "خمسة أيام عمل، وسأتابع الطلب وأبلغك بأي تحديث.",
+              "textEn": "Five working days; I will track it and update you.",
+              "score": 21,
+              "feedbackAr": "مدة واقعية والتزام بالمتابعة.",
+              "feedbackEn": "Realistic timeline and follow-up.",
+              "criteria": {
+                "verify": 90,
+                "law": 70,
+                "empathy": 90,
+                "clarity": 90,
+                "close": 90
+              }
+            },
+            {
+              "textAr": "لا أعرف، راجع المتجر.",
+              "textEn": "I do not know; check with the store.",
+              "score": 4,
+              "feedbackAr": "عدم تقديم التزام.",
+              "feedbackEn": "No commitment offered.",
+              "criteria": {
+                "verify": 20,
+                "law": 20,
+                "empathy": 10,
+                "clarity": 10,
+                "close": 10
+              }
+            },
+            {
+              "textAr": "شهر تقريباً.",
+              "textEn": "About a month.",
+              "score": 5,
+              "feedbackAr": "مدة غير دقيقة وغير واقعية.",
+              "feedbackEn": "Inaccurate and unrealistic.",
+              "criteria": {
+                "verify": 30,
+                "law": 30,
+                "empathy": 10,
+                "clarity": 10,
+                "close": 10
+              }
+            }
+          ]
+        },
+        {
+          "personaAr": "طيب، أنتظر. بس أرجو ما أضطر أشتكي مرة ثانية.",
+          "personaEn": "Fine, I will wait. I just hope I do not have to complain again.",
+          "personaVoice": "saudi-male-merchant",
+          "audio": null,
+          "options": [
+            {
+              "textAr": "سجّلت التزاماً بالمتابعة وسيصلك رقم الطلب. شكراً لتعاونك.",
+              "textEn": "I recorded the follow-up and you will receive the case number. Thank you.",
+              "score": 19,
+              "feedbackAr": "أغلقت المكالمة بوضوح.",
+              "feedbackEn": "Closed the call clearly.",
+              "criteria": {
+                "verify": 70,
+                "law": 70,
+                "empathy": 90,
+                "clarity": 70,
+                "close": 90
+              }
+            },
+            {
+              "textAr": "لا داعي للشكوى، الأمر بسيط.",
+              "textEn": "No need to complain; it is simple.",
+              "score": 3,
+              "feedbackAr": "قللت من قلق المتصل.",
+              "feedbackEn": "Minimised the caller’s concern.",
+              "criteria": {
+                "verify": 10,
+                "law": 10,
+                "empathy": 20,
+                "clarity": 10,
+                "close": 10
+              }
+            },
+            {
+              "textAr": "سأغلق الطلب الآن.",
+              "textEn": "I will close the case now.",
+              "score": 3,
+              "feedbackAr": "أغلقت دون التزام.",
+              "feedbackEn": "Closed without commitment.",
+              "criteria": {
+                "verify": 10,
+                "law": 10,
+                "empathy": 10,
+                "clarity": 10,
+                "close": 10
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "refund": {
+      "scenarioId": "refund",
+      "turns": [
+        {
+          "personaAr": "استلمت منتجاً تالفاً وطلبت استرداد المبلغ، والمتجر يرفض.",
+          "personaEn": "I received a damaged product and asked for a refund; the store refuses.",
+          "options": [
+            {
+              "textAr": "أتفهم. دعنا نتحقق من الفاتورة وحالة المنتج أولاً.",
+              "textEn": "I understand. Let us verify the invoice and the product condition first.",
+              "score": 21,
+              "feedbackAr": "بداية صحيحة: تحقق قبل الحكم.",
+              "feedbackEn": "Correct start: verify before judging.",
+              "criteria": {
+                "verify": 90,
+                "law": 70,
+                "empathy": 90,
+                "clarity": 90,
+                "close": 70
+              }
+            },
+            {
+              "textAr": "المتجر له حق الرفض إذا كانت السياسة مكتوبة.",
+              "textEn": "The store has the right to refuse if the policy is written.",
+              "score": 4,
+              "feedbackAr": "قبلت سياسة المتجر دون فحص المنتج.",
+              "feedbackEn": "Accepted the store policy without checking the product.",
+              "criteria": {
+                "verify": 20,
+                "law": 20,
+                "empathy": 10,
+                "clarity": 10,
+                "close": 10
+              }
+            },
+            {
+              "textAr": "سأحيلك مباشرة إلى القضاء.",
+              "textEn": "I will refer you straight to court.",
+              "score": 5,
+              "feedbackAr": "تصعيد مبكر قبل المسار الإداري.",
+              "feedbackEn": "Premature escalation before the administrative path.",
+              "criteria": {
+                "verify": 30,
+                "law": 30,
+                "empathy": 10,
+                "clarity": 10,
+                "close": 10
+              }
+            }
+          ]
+        },
+        {
+          "personaAr": "الفاتورة موجودة، لكنهم يقولون إنني وقعت على سياسة عدم الإرجاع.",
+          "personaEn": "I have the invoice, but they say I signed a no-return policy.",
+          "options": [
+            {
+              "textAr": "سياسة عدم الإرجاع لا تلغي حقك في المنتج التالف. سأطلب تقريراً فنياً.",
+              "textEn": "A no-return policy does not remove your right over a damaged product. I will request a technical report.",
+              "score": 21,
+              "feedbackAr": "طبّقت الحق فوق شرط المتجر.",
+              "feedbackEn": "Applied the right over the store term.",
+              "criteria": {
+                "verify": 90,
+                "law": 90,
+                "empathy": 70,
+                "clarity": 90,
+                "close": 70
+              }
+            },
+            {
+              "textAr": "إذا وقعت على السياسة، لا يمكننا المساعدة.",
+              "textEn": "If you signed the policy, we cannot help.",
+              "score": 4,
+              "feedbackAr": "أسقطت الحق بموجب شرط.",
+              "feedbackEn": "Waived the right because of a term.",
+              "criteria": {
+                "verify": 20,
+                "law": 20,
+                "empathy": 10,
+                "clarity": 10,
+                "close": 10
+              }
+            },
+            {
+              "textAr": "سأصدر غرامة فورية للمتجر.",
+              "textEn": "I will issue an immediate fine.",
+              "score": 5,
+              "feedbackAr": "غرامة قبل إثبات المخالفة.",
+              "feedbackEn": "Fine before proving the violation.",
+              "criteria": {
+                "verify": 30,
+                "law": 30,
+                "empathy": 10,
+                "clarity": 10,
+                "close": 10
+              }
+            }
+          ]
+        },
+        {
+          "personaAr": "وماذا بعد؟",
+          "personaEn": "So what happens next?",
+          "options": [
+            {
+              "textAr": "سأفتح شكوى وأحدد مهلة 5 أيام للاستجابة، وسأبلغك بالنتيجة.",
+              "textEn": "I will open a complaint, set a 5-day response window, and update you.",
+              "score": 20,
+              "feedbackAr": "مسار واضح والتزام بالمتابعة.",
+              "feedbackEn": "Clear path and follow-up commitment.",
+              "criteria": {
+                "verify": 70,
+                "law": 70,
+                "empathy": 90,
+                "clarity": 90,
+                "close": 90
+              }
+            },
+            {
+              "textAr": "انتظر واتصل بنا لاحقاً.",
+              "textEn": "Wait and call us later.",
+              "score": 4,
+              "feedbackAr": "لا يوجد التزام محدد.",
+              "feedbackEn": "No specific commitment.",
+              "criteria": {
+                "verify": 20,
+                "law": 20,
+                "empathy": 10,
+                "clarity": 10,
+                "close": 10
+              }
+            },
+            {
+              "textAr": "لا أعرف.",
+              "textEn": "I do not know.",
+              "score": 3,
+              "feedbackAr": "لا إجابة.",
+              "feedbackEn": "No answer.",
+              "criteria": {
+                "verify": 10,
+                "law": 10,
+                "empathy": 10,
+                "clarity": 10,
+                "close": 10
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "investor": {
+      "scenarioId": "investor",
+      "turns": [
+        {
+          "personaAr": "أريد افتتاح محمصة قهوة في الرياض والبيع أونلاين. من أين أبدأ؟",
+          "personaEn": "I want to open a coffee roastery in Riyadh and sell online. Where do I start?",
+          "options": [
+            {
+              "textAr": "سأتحقق من الملكية والنشاط أولاً، ثم أبني خطة الترخيص.",
+              "textEn": "I will confirm ownership and activity first, then build the licence roadmap.",
+              "score": 21,
+              "feedbackAr": "بداية منهجية.",
+              "feedbackEn": "Methodical start.",
+              "criteria": {
+                "verify": 90,
+                "law": 90,
+                "empathy": 70,
+                "clarity": 90,
+                "close": 70
+              }
+            },
+            {
+              "textAr": "ابدأ بالبلدية مباشرة.",
+              "textEn": "Start with the municipality directly.",
+              "score": 4,
+              "feedbackAr": "قفزت فوق السجل التجاري.",
+              "feedbackEn": "Skipped the commercial registration.",
+              "criteria": {
+                "verify": 20,
+                "law": 20,
+                "empathy": 10,
+                "clarity": 10,
+                "close": 10
+              }
+            },
+            {
+              "textAr": "تحتاج ترخيص استثمار أجنبي.",
+              "textEn": "You need a foreign investment licence.",
+              "score": 5,
+              "feedbackAr": "افتراض خاطئ للمالك السعودي.",
+              "feedbackEn": "Wrong assumption for a Saudi owner.",
+              "criteria": {
+                "verify": 30,
+                "law": 30,
+                "empathy": 10,
+                "clarity": 10,
+                "close": 10
+              }
+            }
+          ]
+        },
+        {
+          "personaAr": "أنا مالك سعودي، وأريد البيع أونلاين أيضاً.",
+          "personaEn": "I am a Saudi owner, and I want to sell online as well.",
+          "options": [
+            {
+              "textAr": "إذن تحتاج السجل التجاري ورخصة البلدية وسلامة الغذاء وتوثيق المتجر الإلكتروني.",
+              "textEn": "Then you need the CR, municipal licence, food safety and e-store authentication.",
+              "score": 21,
+              "feedbackAr": "قائمة صحيحة ومكتملة.",
+              "feedbackEn": "Correct and complete list.",
+              "criteria": {
+                "verify": 90,
+                "law": 90,
+                "empathy": 70,
+                "clarity": 90,
+                "close": 70
+              }
+            },
+            {
+              "textAr": "السجل التجاري وحده يكفي.",
+              "textEn": "The CR alone is enough.",
+              "score": 4,
+              "feedbackAr": "ناقص.",
+              "feedbackEn": "Incomplete.",
+              "criteria": {
+                "verify": 20,
+                "law": 20,
+                "empathy": 10,
+                "clarity": 10,
+                "close": 10
+              }
+            },
+            {
+              "textAr": "البيع أونلاين لا يحتاج خطوة إضافية.",
+              "textEn": "Online selling needs no extra step.",
+              "score": 4,
+              "feedbackAr": "خطأ في متطلبات التجارة الإلكترونية.",
+              "feedbackEn": "Wrong on e-commerce requirements.",
+              "criteria": {
+                "verify": 20,
+                "law": 20,
+                "empathy": 10,
+                "clarity": 10,
+                "close": 10
+              }
+            }
+          ]
+        },
+        {
+          "personaAr": "وكم التكلفة والمدة؟",
+          "personaEn": "How much and how long?",
+          "options": [
+            {
+              "textAr": "نحو 3,000–4,000 ريال و10–12 يوم عمل، حسب رسوم البلدية.",
+              "textEn": "Around SAR 3,000–4,000 and 10–12 working days, depending on municipal fees.",
+              "score": 20,
+              "feedbackAr": "تقدير واقعي ومشروط.",
+              "feedbackEn": "Realistic, conditional estimate.",
+              "criteria": {
+                "verify": 70,
+                "law": 70,
+                "empathy": 90,
+                "clarity": 90,
+                "close": 90
+              }
+            },
+            {
+              "textAr": "لا أستطيع التقدير.",
+              "textEn": "I cannot estimate.",
+              "score": 3,
+              "feedbackAr": "لا قيمة للمستثمر.",
+              "feedbackEn": "No value to the investor.",
+              "criteria": {
+                "verify": 10,
+                "law": 10,
+                "empathy": 10,
+                "clarity": 10,
+                "close": 10
+              }
+            },
+            {
+              "textAr": "يوم واحد.",
+              "textEn": "One day.",
+              "score": 3,
+              "feedbackAr": "مدة غير واقعية.",
+              "feedbackEn": "Unrealistic timeline.",
+              "criteria": {
+                "verify": 10,
+                "law": 10,
+                "empathy": 10,
+                "clarity": 10,
+                "close": 10
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "rubric": [
+    {
+      "key": "verify",
+      "labelAr": "التحقق من الهوية والوقائع",
+      "labelEn": "Identity and facts",
+      "weight": 20
+    },
+    {
+      "key": "law",
+      "labelAr": "الاستشهاد النظامي",
+      "labelEn": "Legal citation",
+      "weight": 25
+    },
+    {
+      "key": "empathy",
+      "labelAr": "التعاطف والتهدئة",
+      "labelEn": "Empathy and de-escalation",
+      "weight": 20
+    },
+    {
+      "key": "clarity",
+      "labelAr": "وضوح الخطوة التالية",
+      "labelEn": "Clear next step",
+      "weight": 20
+    },
+    {
+      "key": "close",
+      "labelAr": "إغلاق المكالمة",
+      "labelEn": "Call closure",
+      "weight": 15
+    }
+  ],
+  "attempts": [
+    {
+      "nameAr": "سارة القحطاني",
+      "nameEn": "Sara Alqahtani",
+      "score": 92,
+      "scenario": "warranty"
+    },
+    {
+      "nameAr": "ماجد العمري",
+      "nameEn": "Majed Alamri",
+      "score": 78,
+      "scenario": "refund"
+    },
+    {
+      "nameAr": "ريم الدوسري",
+      "nameEn": "Reem Aldosari",
+      "score": 64,
+      "scenario": "investor"
+    },
+    {
+      "nameAr": "عبدالله الغامدي",
+      "nameEn": "Abdullah Alghamdi",
+      "score": 88,
+      "scenario": "warranty"
+    },
+    {
+      "nameAr": "نوف الشهري",
+      "nameEn": "Nouf Alshehri",
+      "score": 71,
+      "scenario": "refund"
+    },
+    {
+      "nameAr": "تركي المطيري",
+      "nameEn": "Turki Almutairi",
+      "score": 83,
+      "scenario": "warranty"
+    }
+  ],
+  "managerMap": [
+    {
+      "branchAr": "الرياض",
+      "branchEn": "Riyadh",
+      "readiness": 88,
+      "weak": "law"
+    },
+    {
+      "branchAr": "جدة",
+      "branchEn": "Jeddah",
+      "readiness": 74,
+      "weak": "empathy"
+    },
+    {
+      "branchAr": "الدمام",
+      "branchEn": "Dammam",
+      "readiness": 81,
+      "weak": "law"
+    },
+    {
+      "branchAr": "مكة",
+      "branchEn": "Makkah",
+      "readiness": 69,
+      "weak": "clarity"
+    },
+    {
+      "branchAr": "أبها",
+      "branchEn": "Abha",
+      "readiness": 77,
+      "weak": "close"
+    },
+    {
+      "branchAr": "المدينة",
+      "branchEn": "Madinah",
+      "readiness": 84,
+      "weak": "verify"
+    }
+  ]
+}

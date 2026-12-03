@@ -1,1 +1,386 @@
-{"generatedAt":"2026-12-02T08:00:00+03:00","metrics":{"stores":56000,"scannedToday":12400,"manualBefore":24000,"detectDays":3,"complaintsQuarter":100000},"stores":[{"id":"ST-4100","nameAr":"متجر لمسة","nameEn":"Lamsa Store","categoryAr":"إلكترونيات","categoryEn":"Electronics","risk":"high","url":"https://store.example/4100","lastScan":"منذ ساعتين","lastScanEn":"2 hours ago","complaints":14,"changeAr":"اختفاء سياسة الإرجاع","changeEn":"Return policy removed","status":"new"},{"id":"ST-4101","nameAr":"سوق التقنية","nameEn":"Tech Souq","categoryAr":"إلكترونيات","categoryEn":"Electronics","risk":"medium","url":"https://store.example/4101","lastScan":"منذ ساعتين","lastScanEn":"2 hours ago","complaints":5,"changeAr":"إعلان خصم غير موثق","changeEn":"Undocumented discount ad","status":"watching"},{"id":"ST-4102","nameAr":"بيت العطور","nameEn":"Perfume House","categoryAr":"عطور","categoryEn":"Perfumes","risk":"low","url":"https://store.example/4102","lastScan":"منذ ساعتين","lastScanEn":"2 hours ago","complaints":0,"changeAr":"لا تغيير","changeEn":"No change","status":"watching"},{"id":"ST-4103","nameAr":"فاشن بوينت","nameEn":"Fashion Point","categoryAr":"أزياء","categoryEn":"Fashion","risk":"medium","url":"https://store.example/4103","lastScan":"منذ ساعتين","lastScanEn":"2 hours ago","complaints":7,"changeAr":"إعلان خصم غير موثق","changeEn":"Undocumented discount ad","status":"watching"},{"id":"ST-4104","nameAr":"مؤسسة النخبة","nameEn":"Elite Est.","categoryAr":"أجهزة منزلية","categoryEn":"Home appliances","risk":"high","url":"https://store.example/4104","lastScan":"منذ 6 ساعات","lastScanEn":"6 hours ago","complaints":18,"changeAr":"اختفاء سياسة الإرجاع","changeEn":"Return policy removed","status":"watching"},{"id":"ST-4105","nameAr":"متجر روائع","nameEn":"Rawaei Store","categoryAr":"هدايا","categoryEn":"Gifts","risk":"low","url":"https://store.example/4105","lastScan":"منذ 6 ساعات","lastScanEn":"6 hours ago","complaints":1,"changeAr":"لا تغيير","changeEn":"No change","status":"watching"},{"id":"ST-4106","nameAr":"دار الأثاث","nameEn":"Furniture House","categoryAr":"أثاث","categoryEn":"Furniture","risk":"medium","url":"https://store.example/4106","lastScan":"منذ 6 ساعات","lastScanEn":"6 hours ago","complaints":10,"changeAr":"إعلان خصم غير موثق","changeEn":"Undocumented discount ad","status":"watching"},{"id":"ST-4107","nameAr":"عالم الساعات","nameEn":"Watch World","categoryAr":"ساعات","categoryEn":"Watches","risk":"high","url":"https://store.example/4107","lastScan":"منذ 6 ساعات","lastScanEn":"6 hours ago","complaints":21,"changeAr":"اختفاء سياسة الإرجاع","changeEn":"Return policy removed","status":"watching"},{"id":"ST-4108","nameAr":"متجر العناية","nameEn":"Care Store","categoryAr":"عناية شخصية","categoryEn":"Personal care","risk":"low","url":"https://store.example/4108","lastScan":"منذ 6 ساعات","lastScanEn":"6 hours ago","complaints":0,"changeAr":"لا تغيير","changeEn":"No change","status":"watching"},{"id":"ST-4109","nameAr":"سوق المنزل","nameEn":"Home Souq","categoryAr":"منزل","categoryEn":"Home","risk":"medium","url":"https://store.example/4109","lastScan":"منذ 6 ساعات","lastScanEn":"6 hours ago","complaints":13,"changeAr":"إعلان خصم غير موثق","changeEn":"Undocumented discount ad","status":"watching"},{"id":"ST-4110","nameAr":"متجر الرياضة","nameEn":"Sports Store","categoryAr":"رياضة","categoryEn":"Sports","risk":"low","url":"https://store.example/4110","lastScan":"منذ 6 ساعات","lastScanEn":"6 hours ago","complaints":0,"changeAr":"لا تغيير","changeEn":"No change","status":"watching"},{"id":"ST-4111","nameAr":"أسواق المدينة","nameEn":"City Markets","categoryAr":"بقالة","categoryEn":"Groceries","risk":"medium","url":"https://store.example/4111","lastScan":"منذ 6 ساعات","lastScanEn":"6 hours ago","complaints":15,"changeAr":"إعلان خصم غير موثق","changeEn":"Undocumented discount ad","status":"watching"}],"selected":{"id":"ST-4100","storeAr":"متجر لمسة","storeEn":"Lamsa Store","categoryAr":"إلكترونيات","categoryEn":"Electronics","url":"https://store.example/4100","crNumber":"1010456789","risk":"high","riskScore":87,"complaints":14,"before":{"labelAr":"قبل 6 أشهر — 2 يونيو 2026","labelEn":"6 months ago — 2 June 2026","returnPolicy":true,"refundWindow":"14 يوماً","refundWindowEn":"14 days","footer":"سياسة الإرجاع · الخصوصية · الشروط","footerEn":"Return policy · Privacy · Terms","price":"1,250 ريال","priceEn":"SAR 1,250"},"after":{"labelAr":"اليوم — 2 ديسمبر 2026","labelEn":"Today — 2 December 2026","returnPolicy":false,"refundWindow":"غير مذكورة","refundWindowEn":"Not stated","footer":"الخصوصية · الشروط","footerEn":"Privacy · Terms","price":"1,250 ريال + 49 رسوم","priceEn":"SAR 1,250 + SAR 49 fee"},"checks":[{"id":"return","labelAr":"سياسة الإرجاع","labelEn":"Return policy","pass":false,"detailAr":"اختفت من التذييل بين يونيو وديسمبر","detailEn":"Disappeared from the footer between June and December"},{"id":"refund","labelAr":"مدة الاسترداد","labelEn":"Refund window","pass":false,"detailAr":"كانت 14 يوماً، أصبحت غير مذكورة","detailEn":"Was 14 days, now not stated"},{"id":"fees","labelAr":"رسوم الدفع","labelEn":"Checkout fees","pass":false,"detailAr":"49 ريالاً تظهر عند الدفع فقط","detailEn":"SAR 49 appears only at checkout"},{"id":"ad","labelAr":"إعلان الخصم","labelEn":"Discount claim","pass":false,"detailAr":"«خصم 70%» دون سعر مرجعي","detailEn":"“70% off” with no reference price"},{"id":"cr","labelAr":"السجل التجاري","labelEn":"Commercial registration","pass":true,"detailAr":"ساري ومطابق","detailEn":"Active and matched"},{"id":"tax","labelAr":"الرقم الضريبي","labelEn":"Tax number","pass":true,"detailAr":"معروض في التذييل","detailEn":"Displayed in the footer"}],"timeline":[{"dateAr":"2 يونيو 2026","dateEn":"2 Jun 2026","eventAr":"توثيق المتجر — سياسة الإرجاع معلنة","eventEn":"Store authenticated — return policy present"},{"dateAr":"18 سبتمبر 2026","dateEn":"18 Sep 2026","eventAr":"اختفاء سياسة الإرجاع من التذييل","eventEn":"Return policy removed from the footer"},{"dateAr":"4 نوفمبر 2026","dateEn":"4 Nov 2026","eventAr":"بدء إعلان «خصم 70%»","eventEn":"“70% off” campaign started"},{"dateAr":"2 ديسمبر 2026","dateEn":"2 Dec 2026","eventAr":"رصد آلي — 14 شكوى متزايدة","eventEn":"Detected automatically — 14 rising complaints"}],"evidence":[{"labelAr":"لقطة مؤرشفة — يونيو","labelEn":"Archived screenshot — June","detailAr":"توقيت ومصدر","detailEn":"Timestamp and source"},{"labelAr":"لقطة اليوم","labelEn":"Today’s screenshot","detailAr":"فرق واضح","detailEn":"Clear diff"},{"labelAr":"سجل النطاق (WHOIS)","labelEn":"Domain record (WHOIS)","detailAr":"مالك النطاق","detailEn":"Domain owner"},{"labelAr":"السجل التجاري","labelEn":"Commercial registration","detailAr":"ساري","detailEn":"Active"},{"labelAr":"مقارنة السعر","labelEn":"Price comparison","detailAr":"الرف مقابل الدفع","detailEn":"Shelf vs checkout"}],"cluster":{"id":"CL-12","count":43,"templateAr":"قالب دفع واحد مشترك","templateEn":"Same checkout template","membersAr":"43 متجراً","membersEn":"43 stores"}},"clusters":[{"id":"CL-12","labelAr":"قالب دفع واحد","labelEn":"Same checkout template","count":43},{"id":"CL-15","labelAr":"نطاق مشترك","labelEn":"Shared domain","count":18},{"id":"CL-19","labelAr":"حساب بنكي واحد","labelEn":"Same bank account","count":9}]}
+{
+  "generatedAt": "2026-12-02T08:00:00+03:00",
+  "metrics": {
+    "stores": 56000,
+    "scannedToday": 12400,
+    "manualBefore": 24000,
+    "detectDays": 3,
+    "complaintsQuarter": 100000
+  },
+  "stores": [
+    {
+      "id": "ST-4100",
+      "nameAr": "متجر لمسة",
+      "nameEn": "Lamsa Store",
+      "categoryAr": "التجارة الإلكترونية",
+      "categoryEn": "E-commerce",
+      "risk": "high",
+      "url": "https://demo.mc.gov.sa/snapshot/lamsa",
+      "crNumber": "1010852432",
+      "lastScan": "منذ ساعتين",
+      "lastScanEn": "2 hours ago",
+      "complaints": 14,
+      "changeAr": "إزالة سياسة الإرجاع",
+      "changeEn": "Return policy removed",
+      "status": "new",
+      "clusterId": "CL-12"
+    },
+    {
+      "id": "ST-4101",
+      "nameAr": "سوق التقنية",
+      "nameEn": "Tech Souq",
+      "categoryAr": "الأجهزة الإلكترونية",
+      "categoryEn": "Electronics",
+      "risk": "high",
+      "url": "https://demo.mc.gov.sa/snapshot/techsouq",
+      "crNumber": "1010527232",
+      "lastScan": "منذ ساعتين",
+      "lastScanEn": "2 hours ago",
+      "complaints": 9,
+      "changeAr": "إزالة سياسة الإرجاع",
+      "changeEn": "Return policy removed",
+      "status": "watching",
+      "clusterId": "CL-12"
+    },
+    {
+      "id": "ST-4102",
+      "nameAr": "بيت العطور",
+      "nameEn": "Perfume House",
+      "categoryAr": "العطور والأزياء",
+      "categoryEn": "Perfume & fashion",
+      "risk": "medium",
+      "url": "https://demo.mc.gov.sa/snapshot/perfume",
+      "crNumber": "4030445370",
+      "lastScan": "منذ ساعتين",
+      "lastScanEn": "2 hours ago",
+      "complaints": 3,
+      "changeAr": "إعلان خصم غير موثق",
+      "changeEn": "Undocumented discount ad",
+      "status": "watching",
+      "clusterId": "CL-15"
+    },
+    {
+      "id": "ST-4103",
+      "nameAr": "فاشن بوينت",
+      "nameEn": "Fashion Point",
+      "categoryAr": "الأزياء",
+      "categoryEn": "Fashion",
+      "risk": "medium",
+      "url": "https://demo.mc.gov.sa/snapshot/fashion",
+      "crNumber": "4030065999",
+      "lastScan": "منذ ساعتين",
+      "lastScanEn": "2 hours ago",
+      "complaints": 6,
+      "changeAr": "إعلان خصم غير موثق",
+      "changeEn": "Undocumented discount ad",
+      "status": "watching",
+      "clusterId": "CL-15"
+    },
+    {
+      "id": "ST-4104",
+      "nameAr": "مؤسسة النخبة للأجهزة",
+      "nameEn": "Elite Devices Est.",
+      "categoryAr": "الأجهزة الإلكترونية",
+      "categoryEn": "Electronics",
+      "risk": "high",
+      "url": "https://demo.mc.gov.sa/snapshot/elite",
+      "crNumber": "1010280354",
+      "lastScan": "منذ 6 ساعات",
+      "lastScanEn": "6 hours ago",
+      "complaints": 12,
+      "changeAr": "إزالة سياسة الإرجاع",
+      "changeEn": "Return policy removed",
+      "status": "watching",
+      "clusterId": "CL-12"
+    },
+    {
+      "id": "ST-4105",
+      "nameAr": "متجر روائع",
+      "nameEn": "Rawaei Store",
+      "categoryAr": "الهدايا والمنوعات",
+      "categoryEn": "Gifts & general",
+      "risk": "low",
+      "url": "https://demo.mc.gov.sa/snapshot/rawaei",
+      "crNumber": "2050488316",
+      "lastScan": "منذ 6 ساعات",
+      "lastScanEn": "6 hours ago",
+      "complaints": 2,
+      "changeAr": "لا تغيير",
+      "changeEn": "No change",
+      "status": "watching",
+      "clusterId": "CL-19"
+    },
+    {
+      "id": "ST-4106",
+      "nameAr": "دار الأثاث",
+      "nameEn": "Furniture House",
+      "categoryAr": "الأثاث",
+      "categoryEn": "Furniture",
+      "risk": "high",
+      "url": "https://demo.mc.gov.sa/snapshot/furniture",
+      "crNumber": "4030522789",
+      "lastScan": "منذ 6 ساعات",
+      "lastScanEn": "6 hours ago",
+      "complaints": 10,
+      "changeAr": "إزالة سياسة الإرجاع",
+      "changeEn": "Return policy removed",
+      "status": "watching",
+      "clusterId": "CL-12"
+    },
+    {
+      "id": "ST-4107",
+      "nameAr": "عالم الساعات",
+      "nameEn": "Watch World",
+      "categoryAr": "الساعات",
+      "categoryEn": "Watches",
+      "risk": "high",
+      "url": "https://demo.mc.gov.sa/snapshot/watch",
+      "crNumber": "1010847152",
+      "lastScan": "منذ 6 ساعات",
+      "lastScanEn": "6 hours ago",
+      "complaints": 8,
+      "changeAr": "إزالة سياسة الإرجاع",
+      "changeEn": "Return policy removed",
+      "status": "watching",
+      "clusterId": "CL-12"
+    },
+    {
+      "id": "ST-4108",
+      "nameAr": "متجر العناية",
+      "nameEn": "Care Store",
+      "categoryAr": "العناية الشخصية",
+      "categoryEn": "Personal care",
+      "risk": "low",
+      "url": "https://demo.mc.gov.sa/snapshot/care",
+      "crNumber": "2050012046",
+      "lastScan": "منذ 6 ساعات",
+      "lastScanEn": "6 hours ago",
+      "complaints": 2,
+      "changeAr": "لا تغيير",
+      "changeEn": "No change",
+      "status": "watching",
+      "clusterId": "CL-19"
+    },
+    {
+      "id": "ST-4109",
+      "nameAr": "سوق المنزل",
+      "nameEn": "Home Souq",
+      "categoryAr": "الأغذية",
+      "categoryEn": "Food",
+      "risk": "medium",
+      "url": "https://demo.mc.gov.sa/snapshot/homesouq",
+      "crNumber": "1010541935",
+      "lastScan": "منذ 6 ساعات",
+      "lastScanEn": "6 hours ago",
+      "complaints": 4,
+      "changeAr": "إعلان خصم غير موثق",
+      "changeEn": "Undocumented discount ad",
+      "status": "watching",
+      "clusterId": "CL-15"
+    },
+    {
+      "id": "ST-4110",
+      "nameAr": "متجر الرياضة",
+      "nameEn": "Sports Store",
+      "categoryAr": "الرياضة",
+      "categoryEn": "Sports",
+      "risk": "low",
+      "url": "https://demo.mc.gov.sa/snapshot/sportsstore",
+      "crNumber": "2050689111",
+      "lastScan": "منذ 6 ساعات",
+      "lastScanEn": "6 hours ago",
+      "complaints": 1,
+      "changeAr": "لا تغيير",
+      "changeEn": "No change",
+      "status": "watching",
+      "clusterId": "CL-19"
+    },
+    {
+      "id": "ST-4111",
+      "nameAr": "أسواق المدينة",
+      "nameEn": "City Markets",
+      "categoryAr": "الأغذية",
+      "categoryEn": "Food",
+      "risk": "medium",
+      "url": "https://demo.mc.gov.sa/snapshot/citymarkets",
+      "crNumber": "1010723132",
+      "lastScan": "منذ 6 ساعات",
+      "lastScanEn": "6 hours ago",
+      "complaints": 5,
+      "changeAr": "إعلان خصم غير موثق",
+      "changeEn": "Undocumented discount ad",
+      "status": "watching",
+      "clusterId": "CL-15"
+    }
+  ],
+  "selected": {
+    "id": "ST-4100",
+    "storeAr": "متجر لمسة",
+    "storeEn": "Lamsa Store",
+    "categoryAr": "التجارة الإلكترونية",
+    "categoryEn": "E-commerce",
+    "url": "https://demo.mc.gov.sa/snapshot/lamsa",
+    "crNumber": "1010852432",
+    "risk": "high",
+    "riskScore": 87,
+    "complaints": 14,
+    "before": {
+      "labelAr": "قبل 6 أشهر — 2 يونيو 2026",
+      "labelEn": "6 months ago — 2 June 2026",
+      "returnPolicy": true,
+      "refundWindow": "14 يوماً",
+      "refundWindowEn": "14 days",
+      "footer": "سياسة الإرجاع · الخصوصية · الشروط",
+      "footerEn": "Return policy · Privacy · Terms",
+      "price": "1,250 ريال",
+      "priceEn": "SAR 1,250"
+    },
+    "after": {
+      "labelAr": "اليوم — 2 ديسمبر 2026",
+      "labelEn": "Today — 2 December 2026",
+      "returnPolicy": false,
+      "refundWindow": "غير مذكورة",
+      "refundWindowEn": "Not stated",
+      "footer": "الخصوصية · الشروط",
+      "footerEn": "Privacy · Terms",
+      "price": "1,250 ريال + 49 ريالاً رسوم دفع",
+      "priceEn": "SAR 1,250 + SAR 49 fee"
+    },
+    "checks": [
+      {
+        "id": "return",
+        "labelAr": "سياسة الإرجاع",
+        "labelEn": "Return policy",
+        "pass": false,
+        "detailAr": "اختفت من التذييل بين يونيو وديسمبر",
+        "detailEn": "Disappeared from the footer between June and December"
+      },
+      {
+        "id": "refund",
+        "labelAr": "مدة الاسترداد",
+        "labelEn": "Refund window",
+        "pass": false,
+        "detailAr": "كانت 14 يوماً، أصبحت غير مذكورة",
+        "detailEn": "Was 14 days, now not stated"
+      },
+      {
+        "id": "fees",
+        "labelAr": "رسوم الدفع",
+        "labelEn": "Checkout fees",
+        "pass": false,
+        "detailAr": "49 ريالاً تظهر عند الدفع فقط",
+        "detailEn": "SAR 49 appears only at checkout"
+      },
+      {
+        "id": "ad",
+        "labelAr": "إعلان الخصم",
+        "labelEn": "Discount claim",
+        "pass": false,
+        "detailAr": "«خصم 70%» دون سعر مرجعي",
+        "detailEn": "“70% off” with no reference price"
+      },
+      {
+        "id": "cr",
+        "labelAr": "السجل التجاري",
+        "labelEn": "Commercial registration",
+        "pass": true,
+        "detailAr": "ساري ومطابق",
+        "detailEn": "Active and matched"
+      },
+      {
+        "id": "tax",
+        "labelAr": "الرقم الضريبي",
+        "labelEn": "Tax number",
+        "pass": true,
+        "detailAr": "معروض في التذييل",
+        "detailEn": "Displayed in the footer"
+      }
+    ],
+    "timeline": [
+      {
+        "dateAr": "2 يونيو 2026",
+        "dateEn": "2 Jun 2026",
+        "eventAr": "توثيق المتجر — سياسة الإرجاع معلنة",
+        "eventEn": "Store authenticated — return policy present"
+      },
+      {
+        "dateAr": "18 سبتمبر 2026",
+        "dateEn": "18 Sep 2026",
+        "eventAr": "إزالة سياسة الإرجاع من التذييل",
+        "eventEn": "Return policy removed from the footer"
+      },
+      {
+        "dateAr": "4 نوفمبر 2026",
+        "dateEn": "4 Nov 2026",
+        "eventAr": "بدء إعلان «خصم 70%»",
+        "eventEn": "“70% off” campaign started"
+      },
+      {
+        "dateAr": "2 ديسمبر 2026",
+        "dateEn": "2 Dec 2026",
+        "eventAr": "رصد آلي — 14 شكوى جديدة",
+        "eventEn": "Detected automatically — 14 rising complaints"
+      }
+    ],
+    "evidence": [
+      {
+        "labelAr": "لقطة مؤرشفة — يونيو",
+        "labelEn": "Archived screenshot — June",
+        "detailAr": "توقيت ومصدر",
+        "detailEn": "Timestamp and source"
+      },
+      {
+        "labelAr": "لقطة اليوم",
+        "labelEn": "Today’s screenshot",
+        "detailAr": "فرق واضح",
+        "detailEn": "Clear diff"
+      },
+      {
+        "labelAr": "سجل النطاق (WHOIS)",
+        "labelEn": "Domain record (WHOIS)",
+        "detailAr": "مالك النطاق",
+        "detailEn": "Domain owner"
+      },
+      {
+        "labelAr": "السجل التجاري",
+        "labelEn": "Commercial registration",
+        "detailAr": "ساري",
+        "detailEn": "Active"
+      },
+      {
+        "labelAr": "مقارنة السعر",
+        "labelEn": "Price comparison",
+        "detailAr": "الرف مقابل الدفع",
+        "detailEn": "Shelf vs checkout"
+      }
+    ],
+    "cluster": {
+      "id": "CL-12",
+      "count": 43,
+      "templateAr": "قالب دفع واحد مشترك",
+      "templateEn": "Same checkout template",
+      "membersAr": "43 متجراً",
+      "membersEn": "43 stores"
+    }
+  },
+  "clusters": [
+    {
+      "id": "CL-12",
+      "labelAr": "قالب دفع واحد",
+      "labelEn": "Same checkout template",
+      "count": 43
+    },
+    {
+      "id": "CL-15",
+      "labelAr": "نطاق مشترك",
+      "labelEn": "Shared domain",
+      "count": 18
+    },
+    {
+      "id": "CL-19",
+      "labelAr": "حساب بنكي واحد",
+      "labelEn": "Same bank account",
+      "count": 9
+    }
+  ]
+}

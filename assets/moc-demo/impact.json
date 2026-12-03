@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-12-02T08:00:00+03:00",
+  "assumptions": {
+    "hourlyCost": 90,
+    "hourlyCostRange": [60, 150],
+    "volumeScale": 100,
+    "volumeScaleRange": [50, 150],
+    "lowFactor": 0.56,
+    "highFactor": 0.825
+  },
+  "items": [
+    { "id": "complaints", "idea": 1, "titleAr": "مساعد الشكاوى", "titleEn": "Complaint assistant", "volume": 843000, "volumeLabelAr": "شكوى سنوياً", "volumeLabelEn": "complaints a year", "minutesSaved": 13, "hourlyCost": 90, "group": null, "noteAr": "38 → 25 دقيقة لكل شكوى.", "noteEn": "38 → 25 minutes per case." },
+    { "id": "setup", "idea": 2, "titleAr": "دليل تأسيس النشاط", "titleEn": "Business setup guide", "volume": 480000, "volumeLabelAr": "مكالمة دعم موفرة", "volumeLabelEn": "support calls avoided", "minutesSaved": 5, "hourlyCost": 90, "group": "calls", "noteAr": "2.4 مكالمة موفرة لكل نشاط جديد.", "noteEn": "2.4 calls avoided per new business." },
+    { "id": "knowledge", "idea": 3, "titleAr": "مساعد الأنظمة والمراكز", "titleEn": "Staff knowledge assistant", "volume": 2400000, "volumeLabelAr": "مكالمة سنوياً", "volumeLabelEn": "calls a year", "minutesSaved": 4.3, "hourlyCost": 90, "group": "calls", "noteAr": "4.5 دقيقة → 20 ثانية لكل إجابة.", "noteEn": "4.5 minutes → 20 seconds per answer." },
+    { "id": "precheck", "idea": 4, "titleAr": "فحص الطلبات والتوثيق", "titleEn": "Application pre-check", "volume": 17000, "volumeLabelAr": "إعادة توثيق سنوياً", "volumeLabelEn": "re-verifications a year", "minutesSaved": 41, "hourlyCost": 90, "group": null, "noteAr": "45 → 4 دقائق للموظف.", "noteEn": "45 → 4 officer minutes." },
+    { "id": "istitlaa", "idea": 5, "titleAr": "قارئ الاشتراكات العامة", "titleEn": "Public consultation reader", "volume": 100, "volumeLabelAr": "مشروع استطلاع سنوياً", "volumeLabelEn": "consultations a year", "minutesSaved": 12000, "hourlyCost": 120, "group": null, "noteAr": "3 أسابيع → 4 ساعات لكل مشروع.", "noteEn": "3 weeks → 4 hours per project." },
+    { "id": "inspector", "idea": 6, "titleAr": "مساعد المفتش الميداني", "titleEn": "Field inspector assistant", "volume": 500000, "volumeLabelAr": "زيارة تفتيش سنوياً", "volumeLabelEn": "inspections a year", "minutesSaved": 20, "hourlyCost": 90, "group": null, "noteAr": "35 → 15 دقيقة لتقرير الزيارة.", "noteEn": "35 → 15 minutes per visit report." },
+    { "id": "deadlines", "idea": 7, "titleAr": "المواعيد النظامية والتذكيرات", "titleEn": "Deadlines & reminders", "volume": 100000, "volumeLabelAr": "إيقاف أو غرامة يمكن وقايتها", "volumeLabelEn": "preventable events", "minutesSaved": 25, "hourlyCost": 90, "group": null, "noteAr": "وقت منشأة ووزارة معاً، وليس وقت موظف فقط.", "noteEn": "Merchant and ministry time combined, not officer time only." },
+    { "id": "watchdog", "idea": 8, "titleAr": "مراقب المتاجر والإعلانات", "titleEn": "Store & ad watchdog", "volume": 24000, "volumeLabelAr": "فحص يدوي سابق سنوياً", "volumeLabelEn": "manual checks a year", "minutesSaved": 96, "hourlyCost": 90, "group": null, "noteAr": "2 ساعة → 0.4 ساعة لكل حالة.", "noteEn": "2 hours → 0.4 hours per case." },
+    { "id": "rankings", "idea": 9, "titleAr": "نقاط الألم إلى التصنيفات", "titleEn": "Pain points to rankings", "volume": 50, "volumeLabelAr": "موجز سنوياً", "volumeLabelEn": "briefs a year", "minutesSaved": 4200, "hourlyCost": 120, "group": null, "noteAr": "أسبوعان → 20 دقيقة لكل موجز.", "noteEn": "2 weeks → 20 minutes per brief." },
+    { "id": "roleplay", "idea": 10, "titleAr": "محاكاة التدريب", "titleEn": "Roleplay simulator", "volume": 1000, "volumeLabelAr": "موظف", "volumeLabelEn": "staff", "minutesSaved": 1200, "hourlyCost": 90, "group": null, "noteAr": "6 أسابيع → أسبوعان للتأهيل.", "noteEn": "6 weeks → 2 weeks to competence." },
+    { "id": "ownership", "idea": 11, "titleAr": "كشف شبكات الملكية", "titleEn": "Ownership finder", "volume": 5000, "volumeLabelAr": "قيادة تحقيق سنوياً", "volumeLabelEn": "investigative leads a year", "minutesSaved": 270, "hourlyCost": 90, "group": null, "noteAr": "6 ساعات → 1.5 ساعة لكل قيادة.", "noteEn": "6 hours → 1.5 hours per lead." }
+  ],
+  "sources": [
+    { "labelAr": "أحجام الشكاوى والتفتيش", "labelEn": "Complaint and inspection volumes", "detailAr": "ملف العرض + إحصاءات الوزارة", "detailEn": "Pitch document + Ministry statistics" },
+    { "labelAr": "أحجام السجلات", "labelEn": "Registration volumes", "detailAr": "إحصاءات القطاع التجاري — 1,905,306 سجلاً", "detailEn": "Business-sector statistics — 1,905,306 CRs" },
+    { "labelAr": "المؤشرات العالمية", "labelEn": "Global indices", "detailAr": "30 مؤشراً من صفحة التقارير العالمية", "detailEn": "30 indices from the Global Reports page" },
+    { "labelAr": "الافتراضات", "labelEn": "Assumptions", "detailAr": "قابلة للتعديل في هذه الشاشة", "detailEn": "Editable on this screen" }
+  ]
+}

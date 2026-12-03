@@ -16,20 +16,20 @@
       "id": "sla-risk",
       "labelAr": "حالات قاربت مهلة الإنجاز",
       "labelEn": "Cases near SLA",
-      "value": "184",
+      "value": "23",
       "deltaAr": "من 214,000 ربع سنوياً",
       "deltaEn": "of 214,000 per quarter",
       "tone": "danger",
-      "noteAr": "تحتاج قراراً خلال 24 ساعة",
-      "noteEn": "Decision needed within 24 hours"
+      "noteAr": "تحتاج قراراً خلال 6 ساعات",
+      "noteEn": "Decision needed within 6 hours"
     },
     {
       "id": "pending-approvals",
       "labelAr": "ملفات جاهزة للاعتماد",
       "labelEn": "Files ready to approve",
-      "value": "312",
-      "deltaAr": "68% من قائمة الانتظار",
-      "deltaEn": "68% of the queue",
+      "value": "140",
+      "deltaAr": "70% من قائمة الانتظار",
+      "deltaEn": "70% of the queue",
       "tone": "success",
       "noteAr": "فحص آلي مكتمل",
       "noteEn": "Automated pre-check complete"
@@ -58,7 +58,11 @@
       "countLabelAr": "شكوى مفتوحة",
       "countLabelEn": "open complaints",
       "tone": "warning",
-      "ideas": [1, 8, 11]
+      "ideas": [
+        1,
+        8,
+        11
+      ]
     },
     {
       "id": "business",
@@ -67,11 +71,15 @@
       "descriptionAr": "خطة تأسيس مخصصة، فحص طلبات المتاجر، وتذكير بالمواعيد النظامية.",
       "descriptionEn": "A tailored setup plan, application pre-check, and deadline reminders.",
       "route": "/moc/business/setup",
-      "count": "312",
+      "count": "140",
       "countLabelAr": "ملف جاهز",
       "countLabelEn": "files ready",
       "tone": "success",
-      "ideas": [2, 4, 7]
+      "ideas": [
+        2,
+        4,
+        7
+      ]
     },
     {
       "id": "policy",
@@ -84,7 +92,10 @@
       "countLabelAr": "تعليق قيد التحليل",
       "countLabelEn": "comments in review",
       "tone": "info",
-      "ideas": [5, 9]
+      "ideas": [
+        5,
+        9
+      ]
     },
     {
       "id": "field",
@@ -93,11 +104,13 @@
       "descriptionAr": "زيارات ميدانية دون اتصال، مسودات مخالفات مدعومة بمصادر، ومتابعة الفروع.",
       "descriptionEn": "Offline field visits, cited violation drafts, and branch follow-up.",
       "route": "/moc/field/inspections",
-      "count": "184",
+      "count": "1420",
       "countLabelAr": "زيارة اليوم",
       "countLabelEn": "visits today",
       "tone": "neutral",
-      "ideas": [6]
+      "ideas": [
+        6
+      ]
     },
     {
       "id": "knowledge",
@@ -110,7 +123,10 @@
       "countLabelAr": "موظف مستفيد",
       "countLabelEn": "staff covered",
       "tone": "success",
-      "ideas": [3, 10]
+      "ideas": [
+        3,
+        10
+      ]
     },
     {
       "id": "oversight",
@@ -123,7 +139,9 @@
       "countLabelAr": "فحص إخفاء",
       "countLabelEn": "concealment checks",
       "tone": "danger",
-      "ideas": [11]
+      "ideas": [
+        11
+      ]
     }
   ],
   "tasks": [
@@ -189,8 +207,8 @@
     }
   ],
   "impact": {
-    "lowSar": 34000000,
-    "highSar": 52000000,
+    "lowSar": 34200000,
+    "highSar": 50400000,
     "hoursLow": 380000,
     "hoursHigh": 560000,
     "noteAr": "نطاق تقديري بعد إزالة التداخل بين مسار الاتصالات والشكاوى. الافتراضات قابلة للتعديل في شاشة الأثر.",
