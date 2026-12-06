@@ -1,35 +1,33 @@
 {
-  "generatedAt": "2026-12-06T05:09:14Z",
+  "generatedAt": "2026-12-06T06:23:32Z",
   "synthetic": true,
   "disclaimerAr": "مكالمات تجريبية مسجلة لمركز عمليات وزارة التجارة. الأصوات والبيانات اصطناعية.",
   "voiceMapping": {
-    "requested": {
-      "customer": "O7RAXQn7KXIEqLr2JNyO",
-      "agent": "QsV9PCczMIklRM6xLPAS"
-    },
-    "used": {
-      "customer": "nPczCjzI2devNBz1zQrb",
-      "agent": "EXAVITQu4vr4xnSDxMaL"
-    },
-    "provider": "elevenlabs",
-    "model": "eleven_multilingual_v2",
-    "note": "Requested library voices are blocked on the free ElevenLabs plan (HTTP 402 paid_plan_required); premade voices were used for this replay pack."
+    "provider": "cartesia",
+    "model": "sonic-3.6",
+    "agent": "Layan",
+    "callers": [
+      "Raed",
+      "Alia"
+    ],
+    "output": "wav 24kHz pcm_s16le",
+    "note": "Saudi Arabic voices from the Cartesia Arabic voice library."
   },
   "calls": [
     {
       "id": "replay-gs01",
-      "titleAr": "التأكيد السنوي للسجل التجاري لمؤسسة فردية",
+      "titleAr": "التأكيد السنوي لمؤسسة فردية",
       "titleEn": "Annual confirmation for a sole establishment",
-      "personaAr": "صاحب مؤسسة فردية صغيرة، متأخر عن التأكيد السنوي ويخاف يتعلق سجله.",
-      "personaEn": "Owner of a small sole establishment, late on the annual confirmation and worried the CR will be suspended.",
+      "personaAr": "أبو محمد، صاحب مؤسسة فردية صغيرة، متأخر عن التأكيد السنوي",
+      "personaEn": "Abu Mohammed, owner of a small sole establishment, late on annual confirmation",
       "source": "demo-scenarios.v1.json#GS01",
       "turns": [
         {
           "speaker": "customer",
-          "textAr": "السلام عليكم، عندي مؤسسة فردية وجاني تنبيه إن السجل يحتاج تأكيد سنوي. وش المطلوب مني بالضبط؟",
+          "textAr": "مساء الخير، أنا عندي مؤسسة فردية صغيرة، وجاني تنبيه إن السجل يحتاج تأكيد سنوي. أنا والله خارج الرياض هالأيام، وأخاف يتعلق السجل. وش المطلوب مني بالضبط؟",
           "textEn": "",
-          "audio": "assets/moc-demo/audio/replay-gs01-1.mp3",
-          "durationSec": 6.78,
+          "audio": "assets/moc-demo/audio/replay-gs01-1.wav",
+          "durationSec": 11.68,
           "atSec": 0.0,
           "card": {
             "serviceId": "KBV2-SVC-6456",
@@ -40,11 +38,11 @@
         },
         {
           "speaker": "agent",
-          "textAr": "وعليكم السلام. هذي خدمة التأكيد السنوي للسجل التجاري لمؤسسة الفردية. تقدمها إلكترونيًا من منصة المركز السعودي للأعمال.",
+          "textAr": "مساء النور، أهلاً بك. تأكيد السجل السنوي تسويه إلكترونياً من منصة المركز السعودي للأعمال، وما يحتاج تروح الفرع. دام المؤسسة فردية وباسمك، تقدر تأكده من حسابك.",
           "textEn": "",
-          "audio": "assets/moc-demo/audio/replay-gs01-2.mp3",
-          "durationSec": 8.96,
-          "atSec": 7.18,
+          "audio": "assets/moc-demo/audio/replay-gs01-2.wav",
+          "durationSec": 12.24,
+          "atSec": 12.08,
           "card": {
             "serviceId": "KBV2-SVC-6456",
             "gate": "commit",
@@ -54,11 +52,11 @@
         },
         {
           "speaker": "customer",
-          "textAr": "طيب أنا صاحب المؤسسة وما عندي شركاء، والسجل باسمي. أروح على التأكيد السنوي على طول؟",
+          "textAr": "طيب أنا صاحب المؤسسة وما عندي شركاء، والسجل باسمي. بس ما أدري إذا كان معلق أو لا، وكيف أعرف؟",
           "textEn": "",
-          "audio": "assets/moc-demo/audio/replay-gs01-3.mp3",
-          "durationSec": 6.41,
-          "atSec": 16.54,
+          "audio": "assets/moc-demo/audio/replay-gs01-3.wav",
+          "durationSec": 7.2,
+          "atSec": 24.72,
           "card": {
             "serviceId": "KBV2-SVC-6456",
             "gate": "commit",
@@ -68,11 +66,11 @@
         },
         {
           "speaker": "agent",
-          "textAr": "إي، دامك مؤسسة فردية والسجل باسمك، خدمتك هي «التأكيد السنوي للسجل التجاري لمؤسسة الفردية». وإذا كان سجلك معلّقًا، فيه خدمة رفع التعليق للسجل التجاري للمؤسسة الفردية.",
+          "textAr": "تفتح السجل من المنصة وتشوف حالته. إذا كان نشط، تأكد البيانات مباشرة. وإذا كان معلق، فيه خدمة رفع التعليق. الرسوم تظهر لك في الفاتورة قبل السداد.",
           "textEn": "",
-          "audio": "assets/moc-demo/audio/replay-gs01-4.mp3",
-          "durationSec": 16.67,
-          "atSec": 23.35,
+          "audio": "assets/moc-demo/audio/replay-gs01-4.wav",
+          "durationSec": 11.2,
+          "atSec": 32.32,
           "card": {
             "serviceId": "KBV2-SVC-6456",
             "gate": "commit",
@@ -84,18 +82,18 @@
     },
     {
       "id": "replay-gs03",
-      "titleAr": "شطب السجل التجاري بعد إغلاق النشاط",
-      "titleEn": "Striking off a commercial registration after closing the business",
-      "personaAr": "صاحب مؤسسة فردية قفل محله وما عاد يبي يكمل، يبي يشطب السجل نهائي.",
-      "personaEn": "Sole-establishment owner who closed his shop and wants to strike off the CR for good.",
+      "titleAr": "شطب السجل بعد إغلاق المحل",
+      "titleEn": "Striking off after closing the shop",
+      "personaAr": "أم عبدالله، صاحبة محل تجاري مغلق، تريد إنهاء السجل",
+      "personaEn": "Umm Abdullah, owner of a closed shop, wants to end the registration",
       "source": "demo-scenarios.v1.json#GS03",
       "turns": [
         {
           "speaker": "customer",
-          "textAr": "السلام عليكم، أنا قفلت المحل من شهرين وما عاد أبي أشتغل. أبي أسكر السجل التجاري حق المؤسسة نهائي.",
+          "textAr": "السلام عليكم، أنا صاحبة محل تجاري وقفلته قبل شهرين، وما عاد أبي أشتغل. أبي أشطب السجل التجاري نهائي، وأنا لحالي ما عندي أحد معي.",
           "textEn": "",
-          "audio": "assets/moc-demo/audio/replay-gs03-1.mp3",
-          "durationSec": 7.2,
+          "audio": "assets/moc-demo/audio/replay-gs03-1.wav",
+          "durationSec": 9.92,
           "atSec": 0.0,
           "card": {
             "serviceId": "KBV2-SVC-7623-MASTER",
@@ -106,11 +104,11 @@
         },
         {
           "speaker": "agent",
-          "textAr": "وعليكم السلام. اللي تطلبه شطب السجل التجاري. الخدمة تشمل شطب سجل المؤسسة عند انتهاء النشاط، وتقدمها إلكترونيًا من منصة المركز السعودي للأعمال.",
+          "textAr": "وعليكم السلام. الشطب يختلف حسب نوع الكيان وحالة السجل. المحل مؤسسة فردية أم شركة؟",
           "textEn": "",
-          "audio": "assets/moc-demo/audio/replay-gs03-2.mp3",
-          "durationSec": 12.45,
-          "atSec": 7.6,
+          "audio": "assets/moc-demo/audio/replay-gs03-2.wav",
+          "durationSec": 6.96,
+          "atSec": 10.32,
           "card": {
             "serviceId": "KBV2-SVC-7623-MASTER",
             "gate": "commit",
@@ -120,11 +118,11 @@
         },
         {
           "speaker": "customer",
-          "textAr": "أنا مؤسسة فردية وما عندي شركاء. أقدم الشطب على طول؟",
+          "textAr": "مؤسسة فردية، وكل شي باسمي.",
           "textEn": "",
-          "audio": "assets/moc-demo/audio/replay-gs03-3.mp3",
-          "durationSec": 4.13,
-          "atSec": 20.44,
+          "audio": "assets/moc-demo/audio/replay-gs03-3.wav",
+          "durationSec": 2.72,
+          "atSec": 17.68,
           "card": {
             "serviceId": "KBV2-SVC-7623-MASTER",
             "gate": "commit",
@@ -134,11 +132,11 @@
         },
         {
           "speaker": "agent",
-          "textAr": "الشطب متاح لبعض حالات المؤسسات حسب حالة السجل؛ راجع حالة السجل قبل التقديم.",
+          "textAr": "طيب، راجعي حالة السجل أول. إذا كان نشط وما عليه التزامات، تقدمين الشطب من المنصة. وإذا عليه ملاحظات أو تراخيص مفتوحة، تظهر لك الخطوات. لا تشطبين قبل ما تراجعين حالة السجل.",
           "textEn": "",
-          "audio": "assets/moc-demo/audio/replay-gs03-4.mp3",
-          "durationSec": 6.78,
-          "atSec": 24.98,
+          "audio": "assets/moc-demo/audio/replay-gs03-4.wav",
+          "durationSec": 13.04,
+          "atSec": 20.8,
           "card": {
             "serviceId": "KBV2-SVC-7623-MASTER",
             "gate": "commit",
@@ -150,18 +148,18 @@
     },
     {
       "id": "replay-gs06",
-      "titleAr": "إلغاء حجز الاسم التجاري أو التنازل عنه",
-      "titleEn": "Cancelling a reserved trade name or waiving it",
-      "personaAr": "عنده اسم تجاري وما عاد يبي يستخدمه، ما يدري يلغيه ولا يتنازل عنه.",
-      "personaEn": "Holds a trade name he no longer uses; unsure whether to cancel it or waive it to someone.",
+      "titleAr": "تنازل عن اسم تجاري مقيد",
+      "titleEn": "Waiving a registered trade name",
+      "personaAr": "فهد، مؤسس مشروع ناشئ، يريد نقل اسمه التجاري لصاحبه",
+      "personaEn": "Fahd, early-stage founder, wants to transfer his trade name",
       "source": "demo-scenarios.v1.json#GS06",
       "turns": [
         {
           "speaker": "customer",
-          "textAr": "السلام عليكم، عندي اسم تجاري وما عاد أبي أستخدمه، وأبي أتخلص منه.",
+          "textAr": "السلام عليكم، أنا حاجز اسم تجاري من فترة، والمشروع تأجل. صاحبي يبي الاسم، وأنا ما أدري ألغي الحجز ولا أتنازل له؟",
           "textEn": "",
-          "audio": "assets/moc-demo/audio/replay-gs06-1.mp3",
-          "durationSec": 4.6,
+          "audio": "assets/moc-demo/audio/replay-gs06-1.wav",
+          "durationSec": 8.72,
           "atSec": 0.0,
           "card": {
             "serviceId": null,
@@ -169,11 +167,11 @@
             "clarifyChips": [
               {
                 "labelAr": "إلغاء الحجز",
-                "textAr": "أبي ألغي حجز الاسم التجاري نهائي، ما أبي أتنازل لأحد."
+                "textAr": "أبي ألغي حجز الاسم"
               },
               {
-                "labelAr": "تنازل لغيري",
-                "textAr": "أبي أتنازل عن الاسم التجاري لولدي."
+                "labelAr": "تنازل",
+                "textAr": "أبي أتنازل عن الاسم لصاحبي"
               }
             ],
             "handoff": null
@@ -181,22 +179,22 @@
         },
         {
           "speaker": "agent",
-          "textAr": "وعليكم السلام. تبي تلغي حجز الاسم إذا كان محجوز، ولا تتنازل عنه لشخص ثاني إذا كان مقيد في سجلك؟",
+          "textAr": "وعليكم السلام. الفرق مهم: إلغاء الحجز يرجع الاسم، والتنازل ينقل حق الاسم لطرف ثاني. الاسم محجوز فقط ولا مقيد بسجل تجاري؟",
           "textEn": "",
-          "audio": "assets/moc-demo/audio/replay-gs06-2.mp3",
-          "durationSec": 7.57,
-          "atSec": 5.0,
+          "audio": "assets/moc-demo/audio/replay-gs06-2.wav",
+          "durationSec": 10.48,
+          "atSec": 9.12,
           "card": {
             "serviceId": null,
             "gate": "clarify",
             "clarifyChips": [
               {
                 "labelAr": "إلغاء الحجز",
-                "textAr": "أبي ألغي حجز الاسم التجاري نهائي، ما أبي أتنازل لأحد."
+                "textAr": "أبي ألغي حجز الاسم"
               },
               {
-                "labelAr": "تنازل لغيري",
-                "textAr": "أبي أتنازل عن الاسم التجاري لولدي."
+                "labelAr": "تنازل",
+                "textAr": "أبي أتنازل عن الاسم لصاحبي"
               }
             ],
             "handoff": null
@@ -204,11 +202,11 @@
         },
         {
           "speaker": "customer",
-          "textAr": "الاسم مقيد في سجلي، وأبي أتنازل عنه لولدي.",
+          "textAr": "الاسم مقيد بسجلي، وأنا بعطيه لصاحبي. يعني تنازل.",
           "textEn": "",
-          "audio": "assets/moc-demo/audio/replay-gs06-3.mp3",
-          "durationSec": 3.76,
-          "atSec": 12.97,
+          "audio": "assets/moc-demo/audio/replay-gs06-3.wav",
+          "durationSec": 4.56,
+          "atSec": 20.0,
           "card": {
             "serviceId": "KBV2-SVC-6455",
             "gate": "commit",
@@ -218,13 +216,97 @@
         },
         {
           "speaker": "agent",
-          "textAr": "طيب، خدمتك هي «التنازل عن الاسم التجاري». تقدمها من منصة المركز السعودي للأعمال.",
+          "textAr": "إي، خدمة التنازل عن الاسم التجاري تنطبق على اسم مقيد بسجلك. وإذا الاسم عائلي، لازم المتنازل له يكون من نفس العائلة.",
           "textEn": "",
-          "audio": "assets/moc-demo/audio/replay-gs06-4.mp3",
-          "durationSec": 6.78,
-          "atSec": 17.13,
+          "audio": "assets/moc-demo/audio/replay-gs06-4.wav",
+          "durationSec": 8.96,
+          "atSec": 24.96,
           "card": {
             "serviceId": "KBV2-SVC-6455",
+            "gate": "commit",
+            "clarifyChips": [],
+            "handoff": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "replay-gs08",
+      "titleAr": "تأسيس شركة مختلطة",
+      "titleEn": "Forming a mixed company",
+      "personaAr": "سعود، مستثمر مقيم معه شريك سعودي، يريد تأسيس شركة",
+      "personaEn": "Saud, foreign investor with a Saudi partner, wants to incorporate",
+      "source": "demo-scenarios.v1.json#GS08",
+      "turns": [
+        {
+          "speaker": "customer",
+          "textAr": "السلام عليكم، أنا مستثمر مقيم وأبي أسس شركة في السعودية. معي شريك سعودي، وأنا ما أدري إذا الشركة تعتبر أجنبية ولا مختلطة. أي خدمة أقدم؟",
+          "textEn": "",
+          "audio": "assets/moc-demo/audio/replay-gs08-1.wav",
+          "durationSec": 10.08,
+          "atSec": 0.0,
+          "card": {
+            "serviceId": null,
+            "gate": "clarify",
+            "clarifyChips": [
+              {
+                "labelAr": "أجنبية بالكامل",
+                "textAr": "كل الشركاء أجانب"
+              },
+              {
+                "labelAr": "مختلطة",
+                "textAr": "معي شريك سعودي"
+              }
+            ],
+            "handoff": null
+          }
+        },
+        {
+          "speaker": "agent",
+          "textAr": "وعليكم السلام. الفرق على حسب جنسيات الشركاء: إذا كلهم أجانب فهي أجنبية، وإذا في شريك سعودي فهي مختلطة. كل الشركاء أجانب ولا معك سعودي؟",
+          "textEn": "",
+          "audio": "assets/moc-demo/audio/replay-gs08-2.wav",
+          "durationSec": 10.56,
+          "atSec": 10.48,
+          "card": {
+            "serviceId": null,
+            "gate": "clarify",
+            "clarifyChips": [
+              {
+                "labelAr": "أجنبية بالكامل",
+                "textAr": "كل الشركاء أجانب"
+              },
+              {
+                "labelAr": "مختلطة",
+                "textAr": "معي شريك سعودي"
+              }
+            ],
+            "handoff": null
+          }
+        },
+        {
+          "speaker": "customer",
+          "textAr": "معي شريك سعودي، يعني مختلطة. الشركة راح تكون ذات مسؤولية محدودة.",
+          "textEn": "",
+          "audio": "assets/moc-demo/audio/replay-gs08-3.wav",
+          "durationSec": 5.04,
+          "atSec": 21.44,
+          "card": {
+            "serviceId": "KBV2-SVC-7608",
+            "gate": "commit",
+            "clarifyChips": [],
+            "handoff": null
+          }
+        },
+        {
+          "speaker": "agent",
+          "textAr": "طيب، خدمتكم هي تأسيس الشركات المختلطة، وتشمل ذات المسؤولية المحدودة والتضامن والتوصية البسيطة. تقدمونها من منصة المركز السعودي للأعمال، وتحتاج ترخيص من وزارة الاستثمار.",
+          "textEn": "",
+          "audio": "assets/moc-demo/audio/replay-gs08-4.wav",
+          "durationSec": 13.04,
+          "atSec": 26.88,
+          "card": {
+            "serviceId": "KBV2-SVC-7608",
             "gate": "commit",
             "clarifyChips": [],
             "handoff": null
@@ -234,18 +316,18 @@
     },
     {
       "id": "replay-gs10",
-      "titleAr": "تسجيل قيد الامتياز التجاري",
-      "titleEn": "Franchise registration",
-      "personaAr": "صاحب علامة تجارية يبي يبدأ امتياز تجاري ويسجل القيد.",
-      "personaEn": "Brand owner starting a franchise and registering the franchise entry.",
+      "titleAr": "تسجيل قيد امتياز تجاري جديد",
+      "titleEn": "Registering a new franchise",
+      "personaAr": "نورة، صاحبة براند قهوة، تريد تسجيل قيد امتياز جديد",
+      "personaEn": "Noura, coffee brand owner, wants to register a new franchise",
       "source": "demo-scenarios.v1.json#GS10",
       "turns": [
         {
           "speaker": "customer",
-          "textAr": "السلام عليكم، عندي علامة تجارية وأبي أبدأ امتياز تجاري. وشلون أسجل القيد؟",
+          "textAr": "هلا، عندي براند قهوة وأبي أبدأ امتياز تجاري. عندي علامة مسجلة، وأبي أسجل القيد. وش أول خطوة؟",
           "textEn": "",
-          "audio": "assets/moc-demo/audio/replay-gs10-1.mp3",
-          "durationSec": 4.88,
+          "audio": "assets/moc-demo/audio/replay-gs10-1.wav",
+          "durationSec": 7.36,
           "atSec": 0.0,
           "card": {
             "serviceId": "KBV2-SVC-6221",
@@ -256,11 +338,11 @@
         },
         {
           "speaker": "agent",
-          "textAr": "وعليكم السلام. تسجيل قيد الامتياز التجاري يتم عبر خدمة «تسجيل قيد الامتياز التجاري» من مركز الامتياز التجاري، وتقدر تسجل أو تعدل أو تلغي القيد إلكترونيًا.",
+          "textAr": "هلا فيك. تقصدين تسجيل قيد جديد، ولا تعديل قيد موجود؟",
           "textEn": "",
-          "audio": "assets/moc-demo/audio/replay-gs10-2.mp3",
-          "durationSec": 13.05,
-          "atSec": 5.28,
+          "audio": "assets/moc-demo/audio/replay-gs10-2.wav",
+          "durationSec": 4.8,
+          "atSec": 7.76,
           "card": {
             "serviceId": "KBV2-SVC-6221",
             "gate": "commit",
@@ -270,11 +352,11 @@
         },
         {
           "speaker": "customer",
-          "textAr": "أنا صاحب العلامة وأبي أسجل قيد جديد، مو تعديل.",
+          "textAr": "قيد جديد. العلامة باسمي، وأنا المانحة.",
           "textEn": "",
-          "audio": "assets/moc-demo/audio/replay-gs10-3.mp3",
-          "durationSec": 3.81,
-          "atSec": 18.73,
+          "audio": "assets/moc-demo/audio/replay-gs10-3.wav",
+          "durationSec": 3.6,
+          "atSec": 12.96,
           "card": {
             "serviceId": "KBV2-SVC-6221",
             "gate": "commit",
@@ -284,11 +366,11 @@
         },
         {
           "speaker": "agent",
-          "textAr": "طيب، تقدم «تسجيل قيد الامتياز التجاري» كقيد جديد من منصة مركز الامتياز التجاري.",
+          "textAr": "طيب، تسجيل قيد الامتياز التجاري خدمة إلكترونية من مركز الامتياز التجاري عبر موقع وزارة التجارة. لازم تقيدين العقد خلال ٩٠ يوم من توقيعه، وتجهزين عقد الامتياز ووثيقة الإفصاح.",
           "textEn": "",
-          "audio": "assets/moc-demo/audio/replay-gs10-4.mp3",
-          "durationSec": 6.5,
-          "atSec": 22.93,
+          "audio": "assets/moc-demo/audio/replay-gs10-4.wav",
+          "durationSec": 13.52,
+          "atSec": 16.96,
           "card": {
             "serviceId": "KBV2-SVC-6221",
             "gate": "commit",
@@ -299,22 +381,22 @@
       ]
     },
     {
-      "id": "replay-knowledge-call",
-      "titleAr": "تحديث ترخيص الفرع بعد تعديل نظام السجل التجاري",
-      "titleEn": "Updating a branch licence after the Commercial Register amendment",
-      "personaAr": "تاجر — مؤسسة النخبة للأجهزة",
-      "personaEn": "Merchant — Elite Devices Est.",
-      "source": "knowledge.json#call",
+      "id": "replay-shop",
+      "titleAr": "فتح كوفي شوب: الاسم والسجل والبلدية",
+      "titleEn": "Opening a coffee shop: name, CR and Balady",
+      "personaAr": "خالد، مؤسس كوفي شوب جديد",
+      "personaEn": "Khalid, new coffee-shop founder",
+      "source": "manual-demo#shop-opening",
       "turns": [
         {
           "speaker": "customer",
-          "textAr": "السلام عليكم، مساء الخير. عندي فرع مسجل من سنة ٢٠١٩، وسمعت إن نظام السجل التجاري تغيّر. هل لازم أحدّث بيانات الفرع قبل نهاية السنة؟",
-          "textEn": "Hello, good evening. I have a branch registered in 2019 and heard the Commercial Register Law changed. Do I need to update the branch data before year end?",
-          "audio": "assets/moc-demo/audio/call-01.mp3",
-          "durationSec": 11.7,
+          "textAr": "السلام عليكم، أنا ناوي أفتح مقهى. وش أول خطوة أسويها؟",
+          "textEn": "",
+          "audio": "assets/moc-demo/audio/replay-shop-1.wav",
+          "durationSec": 4.0,
           "atSec": 0.0,
           "card": {
-            "serviceId": "KBV2-SVC-MASTER-CR-MOD",
+            "serviceId": "KBV2-SVC-7630",
             "gate": "commit",
             "clarifyChips": [],
             "handoff": null
@@ -322,13 +404,13 @@
         },
         {
           "speaker": "agent",
-          "textAr": "وعليكم السلام، أهلاً بك. أتحقق لك من النص الساري الآن، لحظة من فضلك.",
-          "textEn": "Hello, welcome. Let me check the current text for you, one moment.",
-          "audio": "assets/moc-demo/audio/call-02.mp3",
-          "durationSec": 5.71,
-          "atSec": 12.1,
+          "textAr": "وعليكم السلام. الاسم التجاري والسجل التجاري من وزارة التجارة، أما رخصة المحل فمن البلدية. أول خطوة نحجز الاسم، وبعدها تطلع السجل من خدمة إصدار السجل.",
+          "textEn": "",
+          "audio": "assets/moc-demo/audio/replay-shop-2.wav",
+          "durationSec": 11.2,
+          "atSec": 4.4,
           "card": {
-            "serviceId": "KBV2-SVC-MASTER-CR-MOD",
+            "serviceId": "KBV2-SVC-7626-MASTER",
             "gate": "commit",
             "clarifyChips": [],
             "handoff": null
@@ -336,86 +418,42 @@
         },
         {
           "speaker": "customer",
-          "textAr": "الله يعافيك. الفرع شغال وما ودي يتوقف بسبب موضوع التحديث.",
-          "textEn": "Thank you. The branch is operating and I do not want it suspended because of the update.",
-          "audio": "assets/moc-demo/audio/call-03.mp3",
-          "durationSec": 5.11,
-          "atSec": 18.22,
+          "textAr": "طيب ورخصة الأكل والدفاع المدني؟",
+          "textEn": "",
+          "audio": "assets/moc-demo/audio/replay-shop-3.wav",
+          "durationSec": 2.8,
+          "atSec": 16.0,
           "card": {
-            "serviceId": "KBV2-SVC-MASTER-CR-MOD",
+            "serviceId": "KBV2-SVC-7626-MASTER",
             "gate": "commit",
             "clarifyChips": [],
-            "handoff": null
+            "handoff": {
+              "agency": "Balady / SFDA / Civil Defense",
+              "agencyAr": "البلدية وSFDA والدفاع المدني",
+              "reasonAr": "رخصة المحل والأغذية والدفاع المدني ليست من خدمات وزارة التجارة.",
+              "reasonEn": "Shop, food and civil-defence licences are outside the Ministry of Commerce.",
+              "url": "https://balady.gov.sa"
+            }
           }
         },
         {
           "speaker": "agent",
-          "textAr": "واضح. النسخة السارية تمنح الفروع المسجلة قبل ٢٠٢٥ مهلة انتقالية، بشرط عدم تغيير النشاط أو المالك. أتحقق الآن من التاريخ والمادة.",
-          "textEn": "Understood. The current version gives branches registered before 2025 a transitional period, provided the activity and owner do not change. I am checking the exact date and article.",
-          "audio": "assets/moc-demo/audio/call-04.mp3",
-          "durationSec": 10.82,
-          "atSec": 23.72,
+          "textAr": "هذي جهات ثانية. خدمات الوزارة تغطي الاسم والسجل، والباقي تراجعينه الجهة المختصة.",
+          "textEn": "",
+          "audio": "assets/moc-demo/audio/replay-shop-4.wav",
+          "durationSec": 6.16,
+          "atSec": 19.2,
           "card": {
-            "serviceId": "KBV2-SVC-MASTER-CR-MOD",
+            "serviceId": "KBV2-SVC-7626-MASTER",
             "gate": "commit",
             "clarifyChips": [],
-            "handoff": null
-          }
-        },
-        {
-          "speaker": "customer",
-          "textAr": "طيب، وفي رسوم إضافية على التحديث؟",
-          "textEn": "Fine, and is there an extra fee for the update?",
-          "audio": "assets/moc-demo/audio/call-05.mp3",
-          "durationSec": 3.25,
-          "atSec": 34.94,
-          "card": {
-            "serviceId": "KBV2-SVC-MASTER-CR-MOD",
-            "gate": "commit",
-            "clarifyChips": [],
-            "handoff": null
-          }
-        },
-        {
-          "speaker": "agent",
-          "textAr": "التحديث نفسه لا يضيف رسماً جديداً. الرسوم تبقى حسب نوع الكيان، وأرسل لك الآن رابط الخدمة وخطواتها.",
-          "textEn": "The update itself adds no new fee. Fees remain by entity type; I am sending you the service link and steps now.",
-          "audio": "assets/moc-demo/audio/call-06.mp3",
-          "durationSec": 7.71,
-          "atSec": 38.6,
-          "card": {
-            "serviceId": "KBV2-SVC-MASTER-CR-MOD",
-            "gate": "commit",
-            "clarifyChips": [],
-            "handoff": null
-          }
-        },
-        {
-          "speaker": "customer",
-          "textAr": "ممتاز، الله يعطيك العافية.",
-          "textEn": "Excellent, thank you.",
-          "audio": "assets/moc-demo/audio/call-07.mp3",
-          "durationSec": 2.55,
-          "atSec": 46.7,
-          "card": {
-            "serviceId": "KBV2-SVC-MASTER-CR-MOD",
-            "gate": "commit",
-            "clarifyChips": [],
-            "handoff": null
-          }
-        },
-        {
-          "speaker": "agent",
-          "textAr": "وإياك. سجّلت التزاماً بالمتابعة، وستصلك رسالة تذكير قبل انتهاء المهلة. رقم المكالمة معك.",
-          "textEn": "You too. I have recorded a follow-up commitment, and you will receive a reminder before the deadline. Your call reference is on the screen.",
-          "audio": "assets/moc-demo/audio/call-08.mp3",
-          "durationSec": 7.71,
-          "atSec": 49.66,
-          "card": {
-            "serviceId": "KBV2-SVC-MASTER-CR-MOD",
-            "gate": "commit",
-            "clarifyChips": [],
-            "handoff": null
+            "handoff": {
+              "agency": "Balady / SFDA / Civil Defense",
+              "agencyAr": "البلدية وSFDA والدفاع المدني",
+              "reasonAr": "رخصة المحل والأغذية والدفاع المدني ليست من خدمات وزارة التجارة.",
+              "reasonEn": "Shop, food and civil-defence licences are outside the Ministry of Commerce.",
+              "url": "https://balady.gov.sa"
+            }
           }
         }
       ]
