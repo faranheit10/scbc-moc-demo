@@ -1,0 +1,456 @@
+{
+  "synthetic": true,
+  "scope": "moc-core-172",
+  "generatedAt": "2026-12-05T00:00:00.000Z",
+  "scenarios": [
+    {
+      "id": "GS01",
+      "titleAr": "التأكيد السنوي للسجل التجاري لمؤسسة فردية",
+      "titleEn": "Annual confirmation for a sole establishment",
+      "personaAr": "صاحب مؤسسة فردية صغيرة، متأخر عن التأكيد السنوي ويخاف يتعلق سجله.",
+      "personaEn": "Owner of a small sole establishment, late on the annual confirmation and worried the CR will be suspended.",
+      "journeyId": "MJ2",
+      "gate": "commit",
+      "expectedServiceIds": [
+        "KBV2-SVC-6456"
+      ],
+      "clarifyChips": [],
+      "turns": [
+        {
+          "speaker": "customer",
+          "textAr": "السلام عليكم، عندي مؤسسة فردية وجاني تنبيه إن السجل يحتاج تأكيد سنوي. وش المطلوب مني بالضبط؟",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "وعليكم السلام. هذي خدمة التأكيد السنوي للسجل التجاري لمؤسسة الفردية. تقدمها إلكترونيًا من منصة المركز السعودي للأعمال.",
+          "textEn": ""
+        },
+        {
+          "speaker": "customer",
+          "textAr": "طيب أنا صاحب المؤسسة وما عندي شركاء، والسجل باسمي. أروح على التأكيد السنوي على طول؟",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "إي، دامك مؤسسة فردية والسجل باسمك، خدمتك هي «التأكيد السنوي للسجل التجاري لمؤسسة الفردية». وإذا كان سجلك معلّقًا، فيه خدمة رفع التعليق للسجل التجاري للمؤسسة الفردية.",
+          "textEn": ""
+        }
+      ]
+    },
+    {
+      "id": "GS02",
+      "titleAr": "نقل ملكية سجل تجاري بعد وفاة المالك",
+      "titleEn": "Transferring a commercial registration after the owner's death",
+      "personaAr": "أحد أبناء مالك مؤسسة متوفى، يبي ينقل السجل باسمه هو وأخوه.",
+      "personaEn": "Son of a deceased sole-establishment owner who wants to transfer the CR to himself and his brother.",
+      "journeyId": null,
+      "gate": "commit",
+      "expectedServiceIds": [
+        "KBV2-SVC-7681"
+      ],
+      "clarifyChips": [],
+      "turns": [
+        {
+          "speaker": "customer",
+          "textAr": "السلام عليكم، الوالد الله يرحمه كان عنده مؤسسة، وأبي أنقل السجل التجاري باسمي أنا وأخوي.",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "وعليكم السلام، الله يرحمه. هذي حالة نقل ملكية سجل تجاري من شخص متوفى. تقدمها الورثة الشرعيون من منصة المركز السعودي للأعمال.",
+          "textEn": ""
+        },
+        {
+          "speaker": "customer",
+          "textAr": "السجل نشط، وحنا الورثة الشرعيين. وش المستندات اللي نجهزها؟",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "الخدمة تطلب المستندات الشرعية اللي تثبت صفة الورثة وأهلية المالك الجديد. تجهزونها مع الطلب، والخدمة تدرس الموافقات قبل النقل.",
+          "textEn": ""
+        }
+      ]
+    },
+    {
+      "id": "GS03",
+      "titleAr": "شطب السجل التجاري بعد إغلاق النشاط",
+      "titleEn": "Striking off a commercial registration after closing the business",
+      "personaAr": "صاحب مؤسسة فردية قفل محله وما عاد يبي يكمل، يبي يشطب السجل نهائي.",
+      "personaEn": "Sole-establishment owner who closed his shop and wants to strike off the CR for good.",
+      "journeyId": null,
+      "gate": "commit",
+      "expectedServiceIds": [
+        "KBV2-SVC-7623-MASTER"
+      ],
+      "clarifyChips": [],
+      "turns": [
+        {
+          "speaker": "customer",
+          "textAr": "السلام عليكم، أنا قفلت المحل من شهرين وما عاد أبي أشتغل. أبي أسكر السجل التجاري حق المؤسسة نهائي.",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "وعليكم السلام. اللي تطلبه شطب السجل التجاري. الخدمة تشمل شطب سجل المؤسسة عند انتهاء النشاط، وتقدمها إلكترونيًا من منصة المركز السعودي للأعمال.",
+          "textEn": ""
+        },
+        {
+          "speaker": "customer",
+          "textAr": "أنا مؤسسة فردية وما عندي شركاء. أقدم الشطب على طول؟",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "الشطب متاح لبعض حالات المؤسسات حسب حالة السجل؛ راجع حالة السجل قبل التقديم.",
+          "textEn": ""
+        }
+      ]
+    },
+    {
+      "id": "GS04",
+      "titleAr": "شكوى مخالفات نظام الشركات",
+      "titleEn": "Companies-law violation complaint",
+      "personaAr": "شريك أقلية في شركة ذات مسؤولية محدودة، ما يصله اجتماع ولا قوائم مالية.",
+      "personaEn": "Minority partner in an LLC who receives no general assembly notices or financial statements.",
+      "journeyId": "MJ12",
+      "gate": "commit",
+      "expectedServiceIds": [
+        "KBV2-SVC-7947"
+      ],
+      "clarifyChips": [],
+      "turns": [
+        {
+          "speaker": "customer",
+          "textAr": "السلام عليكم، أنا شريك في شركة وصار لي سنة ما شفت الجمعية ولا القوائم المالية، وأبي أشتكي على الشركة.",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "وعليكم السلام. هذي شكوى مخالفات نظام الشركات. تقدمها من منصة المركز السعودي للأعمال، وتوضح فيها المخالفة والمستندات اللي عندك.",
+          "textEn": ""
+        },
+        {
+          "speaker": "customer",
+          "textAr": "الشركة ذات مسؤولية محدودة وأنا شريك فيها. الشكوى تنظرها لجنة؟",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "خدمة «استقبال شكاوى مخالفات نظام الشركات» هي المدخل، وإذا احتاجت اللجنة فيه خدمة «استلام قرار لجنة النظر في مخالفات نظام الشركات».",
+          "textEn": ""
+        }
+      ]
+    },
+    {
+      "id": "GS05",
+      "titleAr": "إفادة أفراد لإثبات السجل التجاري",
+      "titleEn": "Individual commercial-registration statement",
+      "personaAr": "صاحب مؤسسة فردية، البنك طلب منه ورقة تثبت سجله التجاري.",
+      "personaEn": "Sole-establishment owner whose bank asked for proof of his commercial registration.",
+      "journeyId": null,
+      "gate": "commit",
+      "expectedServiceIds": [
+        "KBV2-SVC-7945"
+      ],
+      "clarifyChips": [],
+      "turns": [
+        {
+          "speaker": "customer",
+          "textAr": "السلام عليكم، البنك يطلب مني ورقة تثبت إن عندي سجل تجاري. أنا مؤسسة فردية، وش أطلع؟",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "وعليكم السلام. تطلع «إفادة أفراد» من منصة المركز السعودي للأعمال، من الخدمات العامة ثم مستخرج سجل تجاري / الإفادة التجارية.",
+          "textEn": ""
+        },
+        {
+          "speaker": "customer",
+          "textAr": "طيب الإفادة تطلع باسمي أنا كفرد؟",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "إي، «إفادة أفراد» هي اللي تناسب طلبك، وتقدر تحدد لغة الطباعة وتطبع الإفادة بعد قبولها إلكترونيًا.",
+          "textEn": ""
+        }
+      ]
+    },
+    {
+      "id": "GS06",
+      "titleAr": "إلغاء حجز الاسم التجاري أو التنازل عنه",
+      "titleEn": "Cancelling a reserved trade name or waiving it",
+      "personaAr": "عنده اسم تجاري وما عاد يبي يستخدمه، ما يدري يلغيه ولا يتنازل عنه.",
+      "personaEn": "Holds a trade name he no longer uses; unsure whether to cancel it or waive it to someone.",
+      "journeyId": "MJ9",
+      "gate": "clarify",
+      "expectedServiceIds": [
+        "KBV2-SVC-6454",
+        "KBV2-SVC-6455"
+      ],
+      "clarifyChips": [
+        {
+          "labelAr": "إلغاء الحجز",
+          "textAr": "أبي ألغي حجز الاسم التجاري نهائي، ما أبي أتنازل لأحد."
+        },
+        {
+          "labelAr": "تنازل لغيري",
+          "textAr": "أبي أتنازل عن الاسم التجاري لولدي."
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "customer",
+          "textAr": "السلام عليكم، عندي اسم تجاري وما عاد أبي أستخدمه، وأبي أتخلص منه.",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "وعليكم السلام. تبي تلغي حجز الاسم إذا كان محجوز، ولا تتنازل عنه لشخص ثاني إذا كان مقيد في سجلك؟",
+          "textEn": ""
+        },
+        {
+          "speaker": "customer",
+          "textAr": "الاسم مقيد في سجلي، وأبي أتنازل عنه لولدي.",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "طيب، خدمتك هي «التنازل عن الاسم التجاري». تقدمها من منصة المركز السعودي للأعمال.",
+          "textEn": ""
+        }
+      ]
+    },
+    {
+      "id": "GS07",
+      "titleAr": "تعديل عقد التأسيس: شركة سعودية/خليجية أم مختلطة",
+      "titleEn": "Articles-of-association amendment: Saudi/GCC or mixed company",
+      "personaAr": "شريك في شركة يبي يعدل عقد التأسيس بعد دخول شريك جديد، ما يدري أي خدمة تنطبق.",
+      "personaEn": "Partner amending the articles after a new shareholder joins; unsure which service applies.",
+      "journeyId": null,
+      "gate": "clarify",
+      "expectedServiceIds": [
+        "KBV2-SVC-7609",
+        "KBV2-SVC-7613"
+      ],
+      "clarifyChips": [
+        {
+          "labelAr": "سعودية/خليجية",
+          "textAr": "شركتنا سعودية، كل الشركاء سعوديين."
+        },
+        {
+          "labelAr": "مختلطة",
+          "textAr": "شركتنا مختلطة، فيها شريك أجنبي."
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "customer",
+          "textAr": "السلام عليكم، نبي نعدل عقد التأسيس حق شركتنا ونضيف شريك جديد. وش الخدمة؟",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "وعليكم السلام. شركتكم سعودية/خليجية ولا مختلطة؟",
+          "textEn": ""
+        },
+        {
+          "speaker": "customer",
+          "textAr": "سعودية، كل الشركاء سعوديين.",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "طيب، خدمتكم هي «تعديل عقد التأسيس لشركة سعودية - خليجية». تقدمونها من منصة المركز السعودي للأعمال.",
+          "textEn": ""
+        }
+      ]
+    },
+    {
+      "id": "GS08",
+      "titleAr": "تأسيس شركة: أجنبية أم مختلطة",
+      "titleEn": "Company formation: foreign or mixed",
+      "personaAr": "مستثمر أجنبي يبي يؤسس شركة، ما يدري إذا شركته أجنبية ولا مختلطة.",
+      "personaEn": "Foreign investor forming a company; unsure whether it is foreign or mixed.",
+      "journeyId": null,
+      "gate": "clarify",
+      "expectedServiceIds": [
+        "KBV2-SVC-7607",
+        "KBV2-SVC-7608"
+      ],
+      "clarifyChips": [
+        {
+          "labelAr": "أجنبية بالكامل",
+          "textAr": "كل الشركاء أجانب، ما فيه شريك سعودي."
+        },
+        {
+          "labelAr": "مختلطة",
+          "textAr": "معي شريك سعودي، فالشركة مختلطة."
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "customer",
+          "textAr": "السلام عليكم، أنا مستثمر أجنبي وأبي أسس شركة في السعودية. وش الخدمة؟",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "وعليكم السلام. الشركة كل شركائها أجانب، ولا فيها شريك سعودي؟",
+          "textEn": ""
+        },
+        {
+          "speaker": "customer",
+          "textAr": "معي شريك سعودي، يعني الشركة مختلطة.",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "طيب، خدمتكم هي «تأسيس الشركات المختلطة» للأشكال ذات المسؤولية المحدودة والتضامن والتوصية البسيطة. تقدمونها من منصة المركز السعودي للأعمال.",
+          "textEn": ""
+        }
+      ]
+    },
+    {
+      "id": "GS09",
+      "titleAr": "ترخيص مهنة استشارية وتأسيس شركة مهنية",
+      "titleEn": "Professional consulting licence and professional company",
+      "personaAr": "مستشار سعودي يبي يفتح مكتب استشارات ويؤسس شركة مهنية.",
+      "personaEn": "Saudi consultant opening a consulting office and forming a professional company.",
+      "journeyId": "MJ10",
+      "gate": "commit",
+      "expectedServiceIds": [
+        "KBV2-SVC-7632",
+        "KBV2-SVC-7606"
+      ],
+      "clarifyChips": [],
+      "turns": [
+        {
+          "speaker": "customer",
+          "textAr": "السلام عليكم، أنا مستشار وأبي أفتح مكتب استشارات وأسس شركة مهنية. من وين أبدأ؟",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "وعليكم السلام. تبدأ بترخيص مهنة استشارية، وبعدها تأسيس الشركة المهنية. الخدمتين على منصة المركز السعودي للأعمال.",
+          "textEn": ""
+        },
+        {
+          "speaker": "customer",
+          "textAr": "أنا سعودي وأبي شركة ذات مسؤولية محدودة مهنية. الترخيص أول شي؟",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "إي، تطلع أول شي «إصدار ترخيص مهنة استشارية»، وبعدها تقدم «تأسيس الشركات المهنية» بالشكل اللي اخترته.",
+          "textEn": ""
+        }
+      ]
+    },
+    {
+      "id": "GS10",
+      "titleAr": "تسجيل قيد الامتياز التجاري",
+      "titleEn": "Franchise registration",
+      "personaAr": "صاحب علامة تجارية يبي يبدأ امتياز تجاري ويسجل القيد.",
+      "personaEn": "Brand owner starting a franchise and registering the franchise entry.",
+      "journeyId": null,
+      "gate": "commit",
+      "expectedServiceIds": [
+        "KBV2-SVC-6221"
+      ],
+      "clarifyChips": [],
+      "turns": [
+        {
+          "speaker": "customer",
+          "textAr": "السلام عليكم، عندي علامة تجارية وأبي أبدأ امتياز تجاري. وشلون أسجل القيد؟",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "وعليكم السلام. تسجيل قيد الامتياز التجاري يتم عبر خدمة «تسجيل قيد الامتياز التجاري» من مركز الامتياز التجاري، وتقدر تسجل أو تعدل أو تلغي القيد إلكترونيًا.",
+          "textEn": ""
+        },
+        {
+          "speaker": "customer",
+          "textAr": "أنا صاحب العلامة وأبي أسجل قيد جديد، مو تعديل.",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "طيب، تقدم «تسجيل قيد الامتياز التجاري» كقيد جديد من منصة مركز الامتياز التجاري.",
+          "textEn": ""
+        }
+      ]
+    },
+    {
+      "id": "GS11",
+      "titleAr": "توثيق التجارة الإلكترونية",
+      "titleEn": "E-commerce documentation",
+      "personaAr": "صاحبة متجر إلكتروني على السوشال ميديا، تبي توثقه باسم مؤسستها.",
+      "personaEn": "Owner of a social-media online store who wants to verify it under her establishment.",
+      "journeyId": "MJ11",
+      "gate": "commit",
+      "expectedServiceIds": [
+        "KBV2-SVC-9054"
+      ],
+      "clarifyChips": [],
+      "turns": [
+        {
+          "speaker": "customer",
+          "textAr": "السلام عليكم، عندي متجر إلكتروني على الانستقرام وأبي أوثقه. وش الخدمة؟",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "وعليكم السلام. هذي خدمة توثيق التجارة الإلكترونية، وتقدمها من منصة المركز السعودي للأعمال.",
+          "textEn": ""
+        },
+        {
+          "speaker": "customer",
+          "textAr": "المتجر باسم مؤسستي وعندي سجل تجاري. ينفع أوثقه الحين؟",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "إي، قدم «توثيق التجارة الإلكترونية» من المنصة، وبعد التوثيق تقدر تتأكد من حالته بخدمة الاستعلام عن متجر إلكتروني موثّق.",
+          "textEn": ""
+        }
+      ]
+    },
+    {
+      "id": "GS12",
+      "titleAr": "تجديد الرخصة التجارية عبر البلدية",
+      "titleEn": "Commercial licence renewal via Balady",
+      "personaAr": "صاحب محل رخصته البلدية قربت تنتهي، يحاول يجددها من وزارة التجارة.",
+      "personaEn": "Shop owner whose municipal commercial licence is expiring; tries to renew it through MoC.",
+      "journeyId": null,
+      "gate": "refer",
+      "expectedServiceIds": [],
+      "clarifyChips": [],
+      "turns": [
+        {
+          "speaker": "customer",
+          "textAr": "السلام عليكم، رخصة المحل حقي قربت تنتهي وأبي أجددها. أسويها من نفس المكان ولا وين؟",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "وعليكم السلام. تجديد الرخصة التجارية للمحل خدمة بلدية، مو من خدمات وزارة التجارة. تقدمها عبر منصة بلدي.",
+          "textEn": ""
+        },
+        {
+          "speaker": "customer",
+          "textAr": "أها، يعني مو من المركز السعودي للأعمال؟ طيب وأنا أبي أعدل بيانات الرخصة بعد.",
+          "textEn": ""
+        },
+        {
+          "speaker": "agent",
+          "textAr": "إي، تجديد الرخصة وتعديل بياناتها يكون عبر بلدي. أما خدمات السجل التجاري نفسه فتبقى على منصة المركز السعودي للأعمال.",
+          "textEn": ""
+        }
+      ]
+    }
+  ]
+}

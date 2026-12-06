@@ -1,0 +1,1 @@
+import{zb as s}from"./chunk-ZYQ3C5MR.js";var r=class extends s{constructor(){super(...arguments),this.controlType="imageUpload"}};var t=class extends s{constructor(){super(...arguments),this.controlType="mutiselect"}};export{r as a,t as b};

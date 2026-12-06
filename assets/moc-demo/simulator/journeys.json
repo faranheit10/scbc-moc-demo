@@ -1,0 +1,816 @@
+{
+  "generatedAt": "2026-12-05T00:00:00Z",
+  "synthetic": true,
+  "scope": "moc-core-172",
+  "journeys": [
+    {
+      "id": "MJ1",
+      "titleAr": "بدء النشاط: مؤسسة فردية",
+      "titleEn": "Start a business: sole proprietorship",
+      "goalAr": "أبي أفتح مؤسسة فردية وأبدأ نشاطي التجاري من الصفر، وأعرف وش الخطوات ووين أسجل بعد السجل التجاري.",
+      "goalEn": "",
+      "confidence": "medium",
+      "steps": [
+        {
+          "index": 1,
+          "serviceId": "KBV2-SVC-7630",
+          "titleAr": "حجز الاسم التجاري",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "corpus_supported",
+          "conditional": false,
+          "readinessAr": [
+            "هوية وطنية وعمر 18 سنة على الأقل",
+            "ألا يكون مقدم الطلب موظفاً حكومياً",
+            "نفاذ وطني أو بريد إلكتروني",
+            "ألا تزيد الأرقام في الاسم عن تسعة"
+          ]
+        },
+        {
+          "index": 2,
+          "serviceId": "KBV2-SVC-7626",
+          "titleAr": "إصدار سجل تجاري لمؤسسة فردية ( السعودي - الخليجي )",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": false,
+          "readinessAr": [
+            "عنوان وطني",
+            "عدم وجود سجل قائم لمؤسسة فردية",
+            "عمر 18 سنة على الأقل وألا يكون المدير موظفاً حكومياً",
+            "ترخيص مسبق للأنشطة التي تتطلبه"
+          ]
+        },
+        {
+          "index": 3,
+          "serviceId": "KBV2-SVC-7703",
+          "titleAr": "التسجيل في ضريبة القيمة المضافة (منشآت)",
+          "tier": "adjacent",
+          "owner": "ZATCA",
+          "handoff": "ZATCA",
+          "edgeSupport": "unknown",
+          "conditional": true,
+          "readinessAr": []
+        },
+        {
+          "index": 4,
+          "serviceId": "KBV2-SVC-6317",
+          "titleAr": "تسجيل المنشأة",
+          "tier": "adjacent",
+          "owner": "MHRSD",
+          "handoff": "MHRSD",
+          "edgeSupport": "unknown",
+          "conditional": false,
+          "readinessAr": []
+        },
+        {
+          "index": 5,
+          "serviceId": "KBV2-SVC-9054",
+          "titleAr": "توثيق التجارة الإلكترونية",
+          "tier": "moc_platform",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": true,
+          "readinessAr": [
+            "سجل تجاري ساري أو وثيقة عمل حر",
+            "حساب بنكي تجاري مرتبط",
+            "نطاق متجر فعلي غير منتحل",
+            "عدم الاعتماد الكلي على وسائل التواصل",
+            "شهادة علامة تجارية إن وُجدت (الهيئة السعودية للملكية الفكرية)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MJ2",
+      "titleAr": "التأكيد السنوي لمؤسسة فردية مع جاهزية الرخصة",
+      "titleEn": "Annual CR confirmation for a sole proprietorship, with licence readiness",
+      "goalAr": "سجلي التجاري للمؤسسة عليه تأكيد سنوي، وأبي أتأكد أن بيانات رخصتي سارية قبل ما أأكد عشان ما يتعلق السجل.",
+      "goalEn": "",
+      "confidence": "high",
+      "steps": [
+        {
+          "index": 1,
+          "serviceId": "KBV2-SVC-7523",
+          "titleAr": "تحديث بيانات الرخص التشغيلية لمؤسسة فردية",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": false,
+          "readinessAr": [
+            "سجل تجاري ساري",
+            "رخصة تشغيلية سارية تتضمن النشاط"
+          ]
+        },
+        {
+          "index": 2,
+          "serviceId": "KBV2-SVC-7529",
+          "titleAr": "تجديد رخصة تجارية",
+          "tier": "moc_strict",
+          "owner": "Municipalities",
+          "handoff": "Municipalities",
+          "edgeSupport": "corpus_supported",
+          "conditional": true,
+          "readinessAr": [
+            "حساب بلدي أو نفاذ وطني",
+            "سجل تجاري فعّال",
+            "عقد إيجار أو صك ملكية",
+            "شهادة أدوات سلامة أو تقرير فني"
+          ]
+        },
+        {
+          "index": 3,
+          "serviceId": "KBV2-SVC-6456",
+          "titleAr": "التأكيد السنوي للسجل التجاري لمؤسسة الفردية",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "corpus_supported",
+          "conditional": false,
+          "readinessAr": [
+            "سجل تجاري قائم ورقمه متوفر",
+            "عمر 18 سنة على الأقل",
+            "ألا يكون المستفيد موظفاً حكومياً",
+            "ترخيص ساري للأنشطة المرخصة"
+          ]
+        },
+        {
+          "index": 4,
+          "serviceId": "KBV2-SVC-6457",
+          "titleAr": "رفع التعليق للسجل التجاري للمؤسسة الفردية",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": true,
+          "readinessAr": [
+            "سجل بحالة معلق",
+            "نفاذ وطني",
+            "تفويض إلكتروني إن كان مقدم الطلب غير المالك"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MJ3",
+      "titleAr": "التأكيد السنوي لسجل فرعي لشركة مع بيانات الرخص التشغيلية",
+      "titleEn": "Annual confirmation of a company branch CR with operational licence data",
+      "goalAr": "عندنا شركة ولها سجل فرعي، وأبي أأكد بيانات السجل الفرعي وأحدث بيانات الرخص التشغيلية قبل الموعد.",
+      "goalEn": "",
+      "confidence": "medium",
+      "steps": [
+        {
+          "index": 1,
+          "serviceId": "KBV2-SVC-7522",
+          "titleAr": "تحديث بيانات الرخص التشغيلية لشركة",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": false,
+          "readinessAr": []
+        },
+        {
+          "index": 2,
+          "serviceId": "KBV2-SVC-7790",
+          "titleAr": "التحديث السنوي",
+          "tier": "adjacent",
+          "owner": "MISA",
+          "handoff": "MISA",
+          "edgeSupport": "corpus_implied",
+          "conditional": true,
+          "readinessAr": []
+        },
+        {
+          "index": 3,
+          "serviceId": "KBV2-SVC-7529",
+          "titleAr": "تجديد رخصة تجارية",
+          "tier": "moc_strict",
+          "owner": "Municipalities",
+          "handoff": "Municipalities",
+          "edgeSupport": "unknown",
+          "conditional": true,
+          "readinessAr": []
+        },
+        {
+          "index": 4,
+          "serviceId": "KBV2-SVC-6458",
+          "titleAr": "التأكيد السنوي لبيانات السجل التجاري الفرعي لشركة",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": false,
+          "readinessAr": [
+            "سجل فرعي نشط",
+            "نفاذ وطني",
+            "ترخيص استثماري ساري 30 يوماً للشركات الأجنبية"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MJ4",
+      "titleAr": "تعديل بيانات سجل مؤسسة فردية وتحديث المستفيد",
+      "titleEn": "Update a sole-proprietorship CR and its beneficiary data",
+      "goalAr": "أبي أعدل بيانات سجلي التجاري وأحدث بيانات المستفيد، وأضيف نشاط جديد على السجل والرخصة.",
+      "goalEn": "",
+      "confidence": "medium",
+      "steps": [
+        {
+          "index": 1,
+          "serviceId": "KBV2-SVC-7524",
+          "titleAr": "تحديث بيانات المستفيد للسجل التجاري",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": false,
+          "readinessAr": []
+        },
+        {
+          "index": 2,
+          "serviceId": "KBV2-SVC-7622",
+          "titleAr": "تعديل بيانات السجل التجاري لمؤسسة فردية",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "corpus_implied",
+          "conditional": false,
+          "readinessAr": [
+            "سجل نشط",
+            "ألا يكون مدير الفرع موظفاً حكومياً",
+            "ترخيص ساري عند إضافة نشاط مرخّص",
+            "إفادة إلغاء تراخيص عند إزالة نشاط"
+          ]
+        },
+        {
+          "index": 3,
+          "serviceId": "KBV2-SVC-7559",
+          "titleAr": "خدمة تحديث رخصة نشاط تجاري",
+          "tier": "adjacent",
+          "owner": "Municipalities",
+          "handoff": "Municipalities",
+          "edgeSupport": "unknown",
+          "conditional": true,
+          "readinessAr": []
+        },
+        {
+          "index": 4,
+          "serviceId": "KBV2-SVC-7708",
+          "titleAr": "تعديل بيانات التسجيل",
+          "tier": "adjacent",
+          "owner": "ZATCA",
+          "handoff": "ZATCA",
+          "edgeSupport": "unknown",
+          "conditional": false,
+          "readinessAr": []
+        }
+      ]
+    },
+    {
+      "id": "MJ5",
+      "titleAr": "تعديل سجل شركة بقرار من الشركاء",
+      "titleEn": "Amend a company CR following a shareholder resolution",
+      "goalAr": "الشركاء اتخذوا قراراً بتعديل الشركة، وأبي أحدث السجل التجاري وأوثق القرار بشكل صحيح.",
+      "goalEn": "",
+      "confidence": "medium_high",
+      "steps": [
+        {
+          "index": 1,
+          "serviceId": "KBV2-SVC-7936",
+          "titleAr": "قرار المساهم / قرارات المساهمين / قرارات الأعضاء",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "corpus_supported",
+          "conditional": false,
+          "readinessAr": []
+        },
+        {
+          "index": 2,
+          "serviceId": "KBV2-SVC-7939",
+          "titleAr": "تعديل بيانات السجل التجاري الرئيسي لشركة",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": false,
+          "readinessAr": [
+            "سجل نشط",
+            "نشاط داخل أغراض الشركة",
+            "ترخيص ساري للأنشطة المرخصة",
+            "محضر جمعية للشركات المساهمة",
+            "ترخيص استثماري 30 يوماً للشركات الأجنبية"
+          ]
+        },
+        {
+          "index": 3,
+          "serviceId": "KBV2-SVC-7708",
+          "titleAr": "تعديل بيانات التسجيل",
+          "tier": "adjacent",
+          "owner": "ZATCA",
+          "handoff": "ZATCA",
+          "edgeSupport": "unknown",
+          "conditional": false,
+          "readinessAr": []
+        }
+      ]
+    },
+    {
+      "id": "MJ6",
+      "titleAr": "نقل ملكية السجل التجاري",
+      "titleEn": "Transfer CR ownership",
+      "goalAr": "أبي أنقل ملكية سجلي التجاري لشخص آخر، أو أنتقل ملكية سجل ورثته أو سجل موظف حكومي.",
+      "goalEn": "",
+      "confidence": "medium",
+      "steps": [
+        {
+          "index": 1,
+          "serviceId": "KBV2-SVC-6184",
+          "titleAr": "نقل ملكية سجل تجاري لمؤسسة فردية",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": false,
+          "readinessAr": [
+            "سجل نشط",
+            "المالك الجديد ليس موظفاً حكومياً وليس لديه سجل مؤسسة فردية",
+            "عمر المالك الجديد 18 سنة على الأقل",
+            "اسم السجل ليس شخصياً للمتنازل"
+          ]
+        },
+        {
+          "index": 2,
+          "serviceId": "KBV2-SVC-7524",
+          "titleAr": "تحديث بيانات المستفيد للسجل التجاري",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": true,
+          "readinessAr": []
+        },
+        {
+          "index": 3,
+          "serviceId": "KBV2-SVC-7708",
+          "titleAr": "تعديل بيانات التسجيل",
+          "tier": "adjacent",
+          "owner": "ZATCA",
+          "handoff": "ZATCA",
+          "edgeSupport": "unknown",
+          "conditional": false,
+          "readinessAr": []
+        },
+        {
+          "index": 4,
+          "serviceId": "KBV2-SVC-7902",
+          "titleAr": "إدارة مُلاك المنشأة",
+          "tier": "adjacent",
+          "owner": "GOSI",
+          "handoff": "GOSI",
+          "edgeSupport": "unknown",
+          "conditional": false,
+          "readinessAr": []
+        }
+      ]
+    },
+    {
+      "id": "MJ7",
+      "titleAr": "تحويل فرع شركة خليجية إلى شركة مستقلة",
+      "titleEn": "Convert a GCC company branch into an independent company",
+      "goalAr": "عندنا فرع لشركة خليجية وأبي نفصله ونخليه شركة مستقلة، ونكمل الرخصة والسجل.",
+      "goalEn": "",
+      "confidence": "medium",
+      "steps": [
+        {
+          "index": 1,
+          "serviceId": "KBV2-SVC-7630",
+          "titleAr": "حجز الاسم التجاري",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "corpus_supported",
+          "conditional": false,
+          "readinessAr": []
+        },
+        {
+          "index": 2,
+          "serviceId": "KBV2-SVC-7656",
+          "titleAr": "تحويل فرع شركة خليجية أو مؤسسة مالكها خليجي إلى شركة مستقلة",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": false,
+          "readinessAr": [
+            "نفاذ وطني أو بريد إلكتروني",
+            "اسم تجاري محجوز وساري",
+            "الرقم الموحد للمنشأة",
+            "عقود تأسيس وسجل الشركة الخليجية مصادقان"
+          ]
+        },
+        {
+          "index": 3,
+          "serviceId": "KBV2-SVC-7522",
+          "titleAr": "تحديث بيانات الرخص التشغيلية لشركة",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": true,
+          "readinessAr": []
+        },
+        {
+          "index": 4,
+          "serviceId": "KBV2-SVC-7529",
+          "titleAr": "تجديد رخصة تجارية",
+          "tier": "moc_strict",
+          "owner": "Municipalities",
+          "handoff": "Municipalities",
+          "edgeSupport": "unknown",
+          "conditional": true,
+          "readinessAr": []
+        },
+        {
+          "index": 5,
+          "serviceId": "KBV2-SVC-7906",
+          "titleAr": "تعديل نوع المنشأة",
+          "tier": "adjacent",
+          "owner": "GOSI",
+          "handoff": "GOSI",
+          "edgeSupport": "unknown",
+          "conditional": false,
+          "readinessAr": []
+        },
+        {
+          "index": 6,
+          "serviceId": "KBV2-SVC-7708",
+          "titleAr": "تعديل بيانات التسجيل",
+          "tier": "adjacent",
+          "owner": "ZATCA",
+          "handoff": "ZATCA",
+          "edgeSupport": "unknown",
+          "conditional": false,
+          "readinessAr": []
+        }
+      ]
+    },
+    {
+      "id": "MJ8",
+      "titleAr": "إنهاء النشاط وشطب السجل",
+      "titleEn": "Exit: close the business and strike off the CR",
+      "goalAr": "قررنا نسكر النشاط نهائياً، وأبي أعرف وش نسوي بالتراخيص والتصفية وشطب السجل التجاري.",
+      "goalEn": "",
+      "confidence": "medium_high",
+      "steps": [
+        {
+          "index": 1,
+          "serviceId": "KBV2-SVC-7936",
+          "titleAr": "قرار المساهم / قرارات المساهمين / قرارات الأعضاء",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "corpus_supported",
+          "conditional": true,
+          "readinessAr": []
+        },
+        {
+          "index": 2,
+          "serviceId": "KBV2-SVC-7965",
+          "titleAr": "تصفية الشركات/فروع الشركات الأجنبية",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "corpus_supported",
+          "conditional": true,
+          "readinessAr": [
+            "قرار شركاء/مالك رأس المال بالتصفية موقع ومصادق",
+            "قرار تعيين مصفي",
+            "بيان مالي حديث",
+            "موافقة البنك المركزي أو هيئة سوق المال إن كانت الشركة خاضعة لأحدهما"
+          ]
+        },
+        {
+          "index": 3,
+          "serviceId": "KBV2-SVC-7528",
+          "titleAr": "إلغاء رخصة نشاط تجاري",
+          "tier": "moc_strict",
+          "owner": "Municipalities",
+          "handoff": "Municipalities",
+          "edgeSupport": "corpus_supported",
+          "conditional": true,
+          "readinessAr": []
+        },
+        {
+          "index": 4,
+          "serviceId": "KBV2-SVC-7669",
+          "titleAr": "شطب سجل تجاري رئيسي لشركة",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": false,
+          "readinessAr": [
+            "قرار شركاء/إدارة بالشطب",
+            "إفادة بعدم وجود تراخيص أو إلغاؤها",
+            "شهادة تسجيل استثمار 90 يوماً للشركة الأجنبية"
+          ]
+        },
+        {
+          "index": 5,
+          "serviceId": "MASTER-KBV2-SVC-7437-7438",
+          "titleAr": "إلغاء التسجيل الاستثماري اختيارياً",
+          "tier": "moc_strict",
+          "owner": "MISA",
+          "handoff": "MISA",
+          "edgeSupport": "corpus_implied",
+          "conditional": true,
+          "readinessAr": []
+        },
+        {
+          "index": 6,
+          "serviceId": "KBV2-SVC-7706",
+          "titleAr": "إلغاء التسجيل في ضريبة القيمة المضافة",
+          "tier": "adjacent",
+          "owner": "ZATCA",
+          "handoff": "ZATCA",
+          "edgeSupport": "unknown",
+          "conditional": false,
+          "readinessAr": []
+        },
+        {
+          "index": 7,
+          "serviceId": "KBV2-SVC-7882",
+          "titleAr": "إنهاء نشاط منشأة",
+          "tier": "adjacent",
+          "owner": "GOSI",
+          "handoff": "GOSI",
+          "edgeSupport": "unknown",
+          "conditional": false,
+          "readinessAr": []
+        }
+      ]
+    },
+    {
+      "id": "MJ9",
+      "titleAr": "دورة حياة الاسم التجاري",
+      "titleEn": "Trade-name lifecycle",
+      "goalAr": "حجزت اسم تجاري، وأبي أعرف كيف أمدده، وإذا ما استخدمته كيف ألغيه أو أتنازل عنه، وإذا أحد سجل اسم مشابه وش أسوي.",
+      "goalEn": "",
+      "confidence": "high",
+      "steps": [
+        {
+          "index": 1,
+          "serviceId": "KBV2-SVC-7630",
+          "titleAr": "حجز الاسم التجاري",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "corpus_supported",
+          "conditional": false,
+          "readinessAr": []
+        },
+        {
+          "index": 2,
+          "serviceId": "KBV2-SVC-6453",
+          "titleAr": "تمديد حجز الاسم التجاري",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": true,
+          "readinessAr": []
+        },
+        {
+          "index": 3,
+          "serviceId": "KBV2-SVC-6454",
+          "titleAr": "إلغاء اسم تجاري محجوز",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": true,
+          "readinessAr": []
+        },
+        {
+          "index": 4,
+          "serviceId": "KBV2-SVC-7949",
+          "titleAr": "شكاوى تشابه الأسماء التجارية",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": true,
+          "readinessAr": [
+            "بيانات مقدم الشكوى وصفته",
+            "خطاب بطلب إلغاء قيد الاسم",
+            "مستندات مؤيدة"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MJ10",
+      "titleAr": "مزاولة مهنة استشارية وتأسيس شركة مهنية",
+      "titleEn": "Professional consulting practice and professional company",
+      "goalAr": "أنا مهندس/محاسب وأبي أطلع ترخيص مهنة استشارية، وبعدها أسس شركة مهنية وأجدد الترخيص.",
+      "goalEn": "",
+      "confidence": "high",
+      "steps": [
+        {
+          "index": 1,
+          "serviceId": "KBV2-SVC-7632",
+          "titleAr": "إصدار ترخيص مهنة استشارية",
+          "tier": "moc_platform",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "corpus_supported",
+          "conditional": false,
+          "readinessAr": [
+            "سعودي أو خليجي",
+            "ألا يكون موظفاً حكومياً (أو خطاب من الجهة إن كان عسكرياً)",
+            "بكالوريوس معترف به في نفس المهنة",
+            "خبرة موثقة في التأمينات أو مسار",
+            "عدد نقاط كافٍ للفئة"
+          ]
+        },
+        {
+          "index": 2,
+          "serviceId": "KBV2-SVC-7606",
+          "titleAr": "تأسيس الشركات (ذات المسؤولية المحدودة -التضامن -التوصية البسيطة) المهنية",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": false,
+          "readinessAr": [
+            "رخصة مهنية سارية لأحد الشركاء",
+            "اعتماد مهني للمدير إن كان مرخصاً",
+            "تقرير مقيم إن كان رأس المال عينياً",
+            "نفاذ وطني"
+          ]
+        },
+        {
+          "index": 3,
+          "serviceId": "KBV2-SVC-7635",
+          "titleAr": "تجديد ترخيص مهنة استشارية",
+          "tier": "moc_platform",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": false,
+          "readinessAr": []
+        },
+        {
+          "index": 4,
+          "serviceId": "KBV2-SVC-7631",
+          "titleAr": "تعديل ترخيص مهنة استشارية",
+          "tier": "moc_platform",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": true,
+          "readinessAr": []
+        },
+        {
+          "index": 5,
+          "serviceId": "KBV2-SVC-7638",
+          "titleAr": "إيقاف ترخيص مهني",
+          "tier": "moc_platform",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": true,
+          "readinessAr": []
+        }
+      ]
+    },
+    {
+      "id": "MJ11",
+      "titleAr": "التجارة الإلكترونية وتوثيق المتجر",
+      "titleEn": "E-commerce registration and store verification",
+      "goalAr": "أبي أبيع أونلاين، وأوثق متجري، وأطلع ترخيص تخفيضات إذا بسوي عروض.",
+      "goalEn": "",
+      "confidence": "medium",
+      "steps": [
+        {
+          "index": 1,
+          "serviceId": "KBV2-SVC-7622",
+          "titleAr": "تعديل بيانات السجل التجاري لمؤسسة فردية",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": true,
+          "readinessAr": []
+        },
+        {
+          "index": 2,
+          "serviceId": "KBV2-SVC-9054",
+          "titleAr": "توثيق التجارة الإلكترونية",
+          "tier": "moc_platform",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "corpus_implied",
+          "conditional": false,
+          "readinessAr": [
+            "سجل تجاري أو وثيقة عمل حر سارية",
+            "حساب بنكي تجاري مرتبط",
+            "نطاق متجر فعلي غير منتحل",
+            "سياسات خصوصية واستبدال واسترجاع",
+            "شهادة علامة تجارية إن وُجدت"
+          ]
+        },
+        {
+          "index": 3,
+          "serviceId": "KBV2-SVC-9056",
+          "titleAr": "الاستعلام عن متجر إلكتروني موثّق",
+          "tier": "moc_platform",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": true,
+          "readinessAr": []
+        },
+        {
+          "index": 4,
+          "serviceId": "KBV2-SVC-7643",
+          "titleAr": "إصدار تراخيص التخفيضات (للمتاجر العادية –الإلكترونية)",
+          "tier": "moc_platform",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": true,
+          "readinessAr": [
+            "تخفيض ≥10% من السعر السابق",
+            "تخفيض ≥50% من منتجات المتجر",
+            "قائمة منتجات وأسعار",
+            "فواتير سابقة"
+          ]
+        },
+        {
+          "index": 5,
+          "serviceId": "KBV2-SVC-7559",
+          "titleAr": "خدمة تحديث رخصة نشاط تجاري",
+          "tier": "adjacent",
+          "owner": "Municipalities",
+          "handoff": "Municipalities",
+          "edgeSupport": "unknown",
+          "conditional": true,
+          "readinessAr": []
+        }
+      ]
+    },
+    {
+      "id": "MJ12",
+      "titleAr": "شكوى مخالفات نظام الشركات والاعتراض على إيقاف الرخصة",
+      "titleEn": "Companies-law violation complaint and licence-suspension objection",
+      "goalAr": "أبي أقدم شكوى على مخالفة في الشركة، أو أعترض على إيقاف/إلغاء رخصتي التجارية.",
+      "goalEn": "",
+      "confidence": "medium",
+      "steps": [
+        {
+          "index": 1,
+          "serviceId": "KBV2-SVC-7947",
+          "titleAr": "استقبال شكاوى مخالفات نظام الشركات",
+          "tier": "moc_platform",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "corpus_implied",
+          "conditional": false,
+          "readinessAr": [
+            "مستندات داعمة لوقوع المخالفة"
+          ]
+        },
+        {
+          "index": 2,
+          "serviceId": "KBV2-SVC-7952",
+          "titleAr": "استلام قرار لجنة النظر في مخالفات نظام الشركات",
+          "tier": "moc_platform",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": false,
+          "readinessAr": []
+        },
+        {
+          "index": 3,
+          "serviceId": "KBV2-SVC-7953",
+          "titleAr": "استلام قرار لجنة توقيع عقوبات نظام السجل التجاري",
+          "tier": "moc_strict",
+          "owner": "MoC/SCBC",
+          "handoff": null,
+          "edgeSupport": "unknown",
+          "conditional": true,
+          "readinessAr": []
+        }
+      ]
+    }
+  ]
+}
