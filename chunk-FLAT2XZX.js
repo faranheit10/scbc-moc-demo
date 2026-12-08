@@ -1,1 +1,0 @@
-import{H as n}from"./chunk-ZYQ3C5MR.js";function m(r,...t){let e=n(r);return t.length?e.replace(/\{(\d+)\}/g,(a,o)=>String(t[+o]??"")):e}function u(r,t){return new Intl.DateTimeFormat("ar-u-ca-gregory-nu-latn",{month:"short",year:"2-digit",timeZone:t}).format(new Date(r))}export{m as a,u as b};

@@ -33,7 +33,8 @@
             "serviceId": "KBV2-SVC-6456",
             "gate": "commit",
             "clarifyChips": [],
-            "handoff": null
+            "handoff": null,
+            "triggerText": "تأكيد سنوي"
           }
         },
         {
@@ -44,8 +45,8 @@
           "durationSec": 12.24,
           "atSec": 12.08,
           "card": {
-            "serviceId": "KBV2-SVC-6456",
-            "gate": "commit",
+            "serviceId": null,
+            "gate": "silent",
             "clarifyChips": [],
             "handoff": null
           }
@@ -61,7 +62,8 @@
             "serviceId": "KBV2-SVC-6456",
             "gate": "commit",
             "clarifyChips": [],
-            "handoff": null
+            "handoff": null,
+            "triggerText": "أنا صاحب المؤسسة"
           }
         },
         {
@@ -72,8 +74,8 @@
           "durationSec": 11.2,
           "atSec": 32.32,
           "card": {
-            "serviceId": "KBV2-SVC-6456",
-            "gate": "commit",
+            "serviceId": null,
+            "gate": "silent",
             "clarifyChips": [],
             "handoff": null
           }
@@ -99,7 +101,8 @@
             "serviceId": "KBV2-SVC-7623-MASTER",
             "gate": "commit",
             "clarifyChips": [],
-            "handoff": null
+            "handoff": null,
+            "triggerText": "أشطب السجل"
           }
         },
         {
@@ -110,8 +113,8 @@
           "durationSec": 6.96,
           "atSec": 10.32,
           "card": {
-            "serviceId": "KBV2-SVC-7623-MASTER",
-            "gate": "commit",
+            "serviceId": null,
+            "gate": "silent",
             "clarifyChips": [],
             "handoff": null
           }
@@ -127,7 +130,8 @@
             "serviceId": "KBV2-SVC-7623-MASTER",
             "gate": "commit",
             "clarifyChips": [],
-            "handoff": null
+            "handoff": null,
+            "triggerText": "مؤسسة فردية"
           }
         },
         {
@@ -138,8 +142,8 @@
           "durationSec": 13.04,
           "atSec": 20.8,
           "card": {
-            "serviceId": "KBV2-SVC-7623-MASTER",
-            "gate": "commit",
+            "serviceId": null,
+            "gate": "silent",
             "clarifyChips": [],
             "handoff": null
           }
@@ -174,7 +178,10 @@
                 "textAr": "أبي أتنازل عن الاسم لصاحبي"
               }
             ],
-            "handoff": null
+            "handoff": null,
+            "triggerText": "حاجز اسم تجاري",
+            "questionAr": "الاسم محجوز فقط ولا مقيد بسجل تجاري؟",
+            "questionEn": "Is the name only reserved, or is it registered on a commercial record?"
           }
         },
         {
@@ -186,17 +193,8 @@
           "atSec": 9.12,
           "card": {
             "serviceId": null,
-            "gate": "clarify",
-            "clarifyChips": [
-              {
-                "labelAr": "إلغاء الحجز",
-                "textAr": "أبي ألغي حجز الاسم"
-              },
-              {
-                "labelAr": "تنازل",
-                "textAr": "أبي أتنازل عن الاسم لصاحبي"
-              }
-            ],
+            "gate": "silent",
+            "clarifyChips": [],
             "handoff": null
           }
         },
@@ -211,7 +209,8 @@
             "serviceId": "KBV2-SVC-6455",
             "gate": "commit",
             "clarifyChips": [],
-            "handoff": null
+            "handoff": null,
+            "triggerText": "الاسم مقيد بسجلي"
           }
         },
         {
@@ -222,8 +221,8 @@
           "durationSec": 8.96,
           "atSec": 24.96,
           "card": {
-            "serviceId": "KBV2-SVC-6455",
-            "gate": "commit",
+            "serviceId": null,
+            "gate": "silent",
             "clarifyChips": [],
             "handoff": null
           }
@@ -258,7 +257,10 @@
                 "textAr": "معي شريك سعودي"
               }
             ],
-            "handoff": null
+            "handoff": null,
+            "triggerText": "أسس شركة",
+            "questionAr": "كل الشركاء أجانب ولا معك سعودي؟",
+            "questionEn": "Are all the partners foreigners, or do you have a Saudi partner?"
           }
         },
         {
@@ -270,17 +272,8 @@
           "atSec": 10.48,
           "card": {
             "serviceId": null,
-            "gate": "clarify",
-            "clarifyChips": [
-              {
-                "labelAr": "أجنبية بالكامل",
-                "textAr": "كل الشركاء أجانب"
-              },
-              {
-                "labelAr": "مختلطة",
-                "textAr": "معي شريك سعودي"
-              }
-            ],
+            "gate": "silent",
+            "clarifyChips": [],
             "handoff": null
           }
         },
@@ -295,7 +288,8 @@
             "serviceId": "KBV2-SVC-7608",
             "gate": "commit",
             "clarifyChips": [],
-            "handoff": null
+            "handoff": null,
+            "triggerText": "معي شريك سعودي"
           }
         },
         {
@@ -306,8 +300,8 @@
           "durationSec": 13.04,
           "atSec": 26.88,
           "card": {
-            "serviceId": "KBV2-SVC-7608",
-            "gate": "commit",
+            "serviceId": null,
+            "gate": "silent",
             "clarifyChips": [],
             "handoff": null
           }
@@ -333,7 +327,8 @@
             "serviceId": "KBV2-SVC-6221",
             "gate": "commit",
             "clarifyChips": [],
-            "handoff": null
+            "handoff": null,
+            "triggerText": "امتياز تجاري"
           }
         },
         {
@@ -344,8 +339,8 @@
           "durationSec": 4.8,
           "atSec": 7.76,
           "card": {
-            "serviceId": "KBV2-SVC-6221",
-            "gate": "commit",
+            "serviceId": null,
+            "gate": "silent",
             "clarifyChips": [],
             "handoff": null
           }
@@ -361,7 +356,8 @@
             "serviceId": "KBV2-SVC-6221",
             "gate": "commit",
             "clarifyChips": [],
-            "handoff": null
+            "handoff": null,
+            "triggerText": "قيد جديد"
           }
         },
         {
@@ -372,8 +368,8 @@
           "durationSec": 13.52,
           "atSec": 16.96,
           "card": {
-            "serviceId": "KBV2-SVC-6221",
-            "gate": "commit",
+            "serviceId": null,
+            "gate": "silent",
             "clarifyChips": [],
             "handoff": null
           }
@@ -399,7 +395,8 @@
             "serviceId": "KBV2-SVC-7630",
             "gate": "commit",
             "clarifyChips": [],
-            "handoff": null
+            "handoff": null,
+            "triggerText": "أفتح مقهى"
           }
         },
         {
@@ -410,8 +407,8 @@
           "durationSec": 11.2,
           "atSec": 4.4,
           "card": {
-            "serviceId": "KBV2-SVC-7626-MASTER",
-            "gate": "commit",
+            "serviceId": null,
+            "gate": "silent",
             "clarifyChips": [],
             "handoff": null
           }
@@ -433,7 +430,8 @@
               "reasonAr": "رخصة المحل والأغذية والدفاع المدني ليست من خدمات وزارة التجارة.",
               "reasonEn": "Shop, food and civil-defence licences are outside the Ministry of Commerce.",
               "url": "https://balady.gov.sa"
-            }
+            },
+            "triggerText": "رخصة الأكل"
           }
         },
         {
@@ -444,16 +442,10 @@
           "durationSec": 6.16,
           "atSec": 19.2,
           "card": {
-            "serviceId": "KBV2-SVC-7626-MASTER",
-            "gate": "commit",
+            "serviceId": null,
+            "gate": "silent",
             "clarifyChips": [],
-            "handoff": {
-              "agency": "Balady / SFDA / Civil Defense",
-              "agencyAr": "البلدية وSFDA والدفاع المدني",
-              "reasonAr": "رخصة المحل والأغذية والدفاع المدني ليست من خدمات وزارة التجارة.",
-              "reasonEn": "Shop, food and civil-defence licences are outside the Ministry of Commerce.",
-              "url": "https://balady.gov.sa"
-            }
+            "handoff": null
           }
         }
       ]
